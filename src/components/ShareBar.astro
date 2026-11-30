@@ -1,0 +1,107 @@
+---
+import { absoluteUrl } from '../lib/format';
+
+interface Props {
+  title: string;
+  slug: string;
+}
+
+const { title, slug } = Astro.props;
+const url = absoluteUrl(`/articles/${slug}/`);
+const encodedUrl = encodeURIComponent(url);
+const encodedTitle = encodeURIComponent(title);
+const xHref = `https://x.com/intent/post?text=${encodedTitle}&url=${encodedUrl}`;
+const linkedInHref = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+const mailHref = `mailto:?subject=${encodedTitle}&body=${encodedUrl}`;
+const smsHref = `sms:?&body=${encodeURIComponent(`${title} ${url}`)}`;
+---
+<nav class="share-bar" id="share-bar" aria-labelledby="share-heading">
+  <h2 id="share-heading">Share this calmly</h2>
+  <p class="share-lead">If it helped, pass the page along. The address is the whole thing.</p>
+  <ul class="share-links">
+    <li>
+      <a href={xHref} target="_blank" rel="noopener noreferrer" aria-label="Share this article on X, opens in a new tab">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.401-6.231-4.714 6.231H2.744l7.727-8.835L1.254 2.25H8.08l4.253 5.622L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+        </svg>
+        <span>X</span>
+      </a>
+    </li>
+    <li>
+      <a href={linkedInHref} target="_blank" rel="noopener noreferrer" aria-label="Share this article on LinkedIn, opens in a new tab">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M5.7 3.4a2 2 0 1 1 0 4 2 2 0 0 1 0-4ZM4 9.1h3.4V20.6H4V9.1Zm5.6 0h3.3v1.6h.05c.46-.86 1.58-1.76 3.25-1.76 3.48 0 4.12 2.29 4.12 5.27v6.39h-3.4v-5.66c0-1.35-.02-3.08-1.88-3.08-1.88 0-2.17 1.47-2.17 2.98v5.76H9.6V9.1Z" />
+        </svg>
+        <span>LinkedIn</span>
+      </a>
+    </li>
+    <li>
+      <a
+        href={url}
+        data-share="instagram"
+        data-title={title}
+        aria-label="Share this article on Instagram"
+      >
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="currentColor" fill-rule="evenodd" d="M8 3.5h8A4.5 4.5 0 0 1 20.5 8v8a4.5 4.5 0 0 1-4.5 4.5H8A4.5 4.5 0 0 1 3.5 16V8A4.5 4.5 0 0 1 8 3.5Zm0 1.7A2.8 2.8 0 0 0 5.2 8v8A2.8 2.8 0 0 0 8 18.8h8A2.8 2.8 0 0 0 18.8 16V8A2.8 2.8 0 0 0 16 5.2H8Zm4 2.2a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 0 1 0-9.2Zm0 1.7a2.9 2.9 0 1 0 0 5.8 2.9 2.9 0 0 0 0-5.8ZM17.35 6.55a1.05 1.05 0 1 1-2.1 0 1.05 1.05 0 0 1 2.1 0Z" />
+        </svg>
+        <span>Instagram</span>
+      </a>
+    </li>
+    <li>
+      <a href={mailHref} aria-label="Email this article">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <rect x="3.25" y="5.25" width="17.5" height="13.5" rx="1.7" fill="none" stroke="currentColor" stroke-width="1.7" />
+          <path d="M4 7.2 12 12.6 20 7.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+        <span>Email</span>
+      </a>
+    </li>
+    <li>
+      <a href={smsHref} aria-label="Text this article">
+        <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5.2 5.2h13.6a1.4 1.4 0 0 1 1.4 1.4v7.4a1.4 1.4 0 0 1-1.4 1.4H9.1L5.2 19.2V6.6a1.4 1.4 0 0 1 1.4-1.4Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" />
+        </svg>
+        <span>Text</span>
+      </a>
+    </li>
+  </ul>
+  <p class="share-status" id="share-status" role="status"></p>
+</nav>
+<script is:inline>
+  (() => {
+    const link = document.querySelector('#share-bar [data-share="instagram"]');
+    const status = document.getElementById('share-status');
+    if (!link || !status) return;
+    const copied = 'Link copied, paste it into your story or DM';
+    const showCopied = (pageUrl) => {
+      const clipboard = navigator.clipboard;
+      if (!clipboard || typeof clipboard.writeText !== 'function') {
+        status.textContent = 'Copy the address from this link.';
+        return;
+      }
+      clipboard.writeText(pageUrl).then(() => {
+        status.textContent = copied;
+      }).catch(() => {
+        status.textContent = 'Copy the address from this link.';
+      });
+    };
+    link.addEventListener('click', (event) => {
+      if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+      const pageUrl = link.href;
+      const pageTitle = link.getAttribute('data-title') || '';
+      if (typeof navigator.share === 'function') {
+        event.preventDefault();
+        navigator.share({ title: pageTitle, text: pageTitle, url: pageUrl }).catch((error) => {
+          if (error && error.name === 'AbortError') return;
+          showCopied(pageUrl);
+        });
+        return;
+      }
+      if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+        event.preventDefault();
+        showCopied(pageUrl);
+      }
+    });
+  })();
+</script>

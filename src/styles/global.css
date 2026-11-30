@@ -571,6 +571,83 @@ h1 {
 .newsletter h2 { margin: 0; font-size: 1.35rem; color: var(--heading); }
 .newsletter p { margin: 0; color: var(--muted); }
 
+.share-bar {
+  margin-top: 2.5rem;
+  padding: 1.1rem 1.1rem 1.15rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+}
+
+.share-bar h2 {
+  margin: 0;
+  font-size: 1.45rem;
+  font-style: italic;
+  font-weight: 650;
+  color: var(--heading);
+}
+
+.share-lead {
+  margin: 0.35rem 0 0.9rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+}
+
+.share-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.share-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0.4rem 0.85rem;
+  border: 1px solid var(--heading);
+  background: var(--bg);
+  color: var(--heading);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  text-decoration: none;
+}
+
+.share-links a:hover {
+  background: var(--bronze-bg);
+  text-decoration: none;
+}
+
+:root[data-theme="dark"] .share-links a {
+  color: var(--ink);
+  border-color: var(--ink);
+}
+
+.share-links svg {
+  width: 1.15rem;
+  height: 1.15rem;
+  max-width: 1.15rem;
+  flex: none;
+  display: block;
+}
+
+.share-status {
+  margin: 0;
+  min-height: 0;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+}
+
+.share-status:not(:empty) { margin-top: 0.75rem; }
+
 .site-footer {
   background: var(--stone);
   color: var(--on-stone-muted);
@@ -644,7 +721,7 @@ th { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; text-
 }
 
 @media print {
-  .site-header, .site-footer, .theme-toggle, .toc, .newsletter, .next-step { display: none !important; }
+  .site-header, .site-footer, .theme-toggle, .toc, .newsletter, .share-bar, .next-step { display: none !important; }
   body { background: white; color: black; }
   a { color: black; }
 }
