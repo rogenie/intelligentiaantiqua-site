@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280">
+  <rect width="520" height="280" fill="#fbf7f0"/>
+  <rect x="16" y="48" width="140" height="100" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="32" y="92" fill="#1c1612" font-family="Georgia, serif" font-size="15">Assistant</text>
+  <text x="32" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="15">offers a link</text>
+  <path d="M164 98 H186" stroke="#6b3a24" stroke-width="3"/>
+  <rect x="194" y="48" width="140" height="100" fill="#f4efe6" stroke="#241e18"/>
+  <text x="210" y="92" fill="#1c1612" font-family="Georgia, serif" font-size="15">You open</text>
+  <text x="210" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="15">the address</text>
+  <path d="M342 98 H364" stroke="#6b3a24" stroke-width="3"/>
+  <rect x="372" y="48" width="132" height="100" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="388" y="92" fill="#1c1612" font-family="Georgia, serif" font-size="15">You approve</text>
+  <text x="388" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="15">payment</text>
+  <text x="16" y="210" fill="#4a433c" font-family="Georgia, serif" font-size="15">The suggestion is not the payment. Your approval is.</text>
+</svg>
