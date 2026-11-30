@@ -10,18 +10,19 @@ const crumbs = [
   { label: 'Family AI Safety Kit', href: '/safety-kit/' },
 ];
 const pageName = 'Family AI Safety Kit';
+const headline = 'Agree on the family code word before a call sounds like Mom.';
 const updated = new Date(`${site.policiesUpdated}T00:00:00.000Z`);
 const amazonUrl = safetyKit.amazonUrl.trim();
 const preorderUrl = safetyKit.preorderUrl.trim();
 const listed = safetyKit.status === 'amazon' && amazonUrl.startsWith('https://');
 const preorder = safetyKit.status === 'preorder' && preorderUrl.startsWith('https://');
 const description = preorder
-  ? `Four write-in code-word cards, a call-back magnet, six webcam covers, and a setup card. Pre-order, $${safetyKit.price.toFixed(2)}, free US shipping.`
+  ? `Pre-order the Family AI Safety Kit for $${safetyKit.price.toFixed(2)}. Four code-word cards, a call-back magnet, six webcam covers, and the free plan.`
   : 'Four write-in code-word cards, a call-back magnet, six webcam covers, and a setup card. It helps a family agree on a plan to verify calls and messages.';
 const product = safetyKitProduct();
 const graph = buildGraph({
   crumbs,
-  page: { name: pageName, description, path: '/safety-kit/' },
+  page: { name: headline, description, path: '/safety-kit/' },
 });
 if (product) graph.push(product);
 const guide = '/articles/ai-scams-voice-clones-and-deepfakes/';
@@ -31,9 +32,10 @@ const flatlayAlt =
 const fridgeAlt =
   'A cream magnet on a white refrigerator that says Hang up, Call back, Ask the code word, next to a hand holding a write-in card labeled Our family code word, with a child’s drawing on the fridge door.';
 const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
+const buttonLabel = `Pre-order now: $${safetyKit.price.toFixed(2)}, free US shipping`;
 ---
 <Base
-  title={`${pageName} · ${site.name}`}
+  title={`${headline} · ${site.name}`}
   description={description}
   image={flatlay}
   imageAlt={flatlayAlt}
@@ -43,10 +45,10 @@ const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
 >
   <Breadcrumbs items={crumbs} />
   <header class="page-header">
-    <p class="kicker">{listed ? 'Our product' : preorder ? 'A plan, not a promise' : 'Coming soon'}</p>
-    <h1>{pageName}</h1>
+    <p class="kicker">{listed ? 'Our product' : preorder ? 'Pre-order' : 'Coming soon'}</p>
+    <h1>{headline}</h1>
     <p class="lede">
-      It helps a family agree on a plan to verify calls and messages. The <a href={guide}>voice-clone guide</a> is the free method. The cards are a convenience.
+      You have heard that a copied voice can ask for money. You do not yet have a word the household agreed on. This kit helps a family agree on that plan, and practice it. The plan is free. The cards are a convenience.
     </p>
     <p>{companyLine}</p>
     <p class="meta">Updated <time datetime={site.policiesUpdated}>{formatDate(updated)}</time></p>
@@ -71,10 +73,10 @@ const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
         fetchpriority="high"
         decoding="async"
       />
-      <figcaption>{mockupCaption}</figcaption>
+      <figcaption>Four write-in cards, the call-back magnet, six webcam covers, and the setup card. {mockupCaption}</figcaption>
     </figure>
     <div class="kit-offer">
-      <h2 id="availability">{listed ? 'Where the kit is listed' : preorder ? 'Pre-order' : 'Availability'}</h2>
+      <h2 id="availability">{listed ? 'Where the kit is listed' : preorder ? 'The offer' : 'Availability'}</h2>
       {listed ? (
         <>
           <p>The kit is listed on Amazon. This page does not show a price.</p>
@@ -84,14 +86,14 @@ const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
         </>
       ) : preorder ? (
         <>
+          <p>${safetyKit.price.toFixed(2)}, plus sales tax where applicable. Free US shipping. US shipping addresses only. Quantity 1–5.</p>
           <div class="preorder-offer">
-            <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">Pre-order now: ${safetyKit.price.toFixed(2)}, free US shipping</a>
-            <p>
-              Pre-order: ships within 4-6 weeks. Full refund anytime before it ships; contact us at <a href="/contact/">{site.url}/contact/</a>.
-            </p>
+            <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">{buttonLabel}</a>
           </div>
+          <p>
+            Pre-order: ships within 4-6 weeks. Full refund anytime before it ships; contact us at <a href="/contact/">{site.url}/contact/</a>.
+          </p>
           <p>{cardStatementNote}</p>
-          <p>Plus sales tax where applicable. Free US shipping. US shipping addresses only. Quantity 1–5.</p>
           <p>The <a href="/refunds/">refund policy</a> is a full refund anytime before the order ships.</p>
         </>
       ) : (
@@ -103,13 +105,50 @@ const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
     </div>
   </div>
   <div class="prose">
-    <h2 id="contents">What is in the box</h2>
-    <p>The kit contains four things:</p>
+    <h2 id="the-call">The call you have already imagined</h2>
+    <p>The phone rings after dinner. The voice is your mother, or it is your kid. The story is short: a tow, a hospital desk, a payment that has to leave before you talk to anyone else.</p>
+    <p>This is a hypothetical. It is not a report from a buyer. It is not a case this desk handled. It is the call you can already hear, because you already know a familiar voice can be faked.</p>
+    <p>If that picture did nothing to you, close the tab. If it landed, you are who this page is for.</p>
+
+    <h2 id="the-problem">You have heard of the trick. You do not have the word.</h2>
+    <p>
+      A copied voice is a use of Super Intelligence (SI), still widely called AI. The <a href={guide}>voice-clone guide</a> is the free account of how that shows up, and of what to do. Most people who land here are past “what is a voice clone?” They are stuck on the next question: what does our family do when the voice is right and the story is fast?
+    </p>
+    <p>Right now the answer is usually nothing written down. No word you both chose. No three lines on the fridge. The fear is real. The plan is missing. That is the whole problem.</p>
+
+    <h2 id="the-method">The free method, in three lines</h2>
+    <p>Hang up. Call back on a number you already saved. Ask the code word.</p>
+    <p>Not the number the caller just dictated. The number that was in the phone before this call. If the person is real, they can answer that number, and they can say the word. If they cannot, you are still in your kitchen, and the money is still in your account.</p>
+    <p>You can do those three lines with no purchase. The <a href={guide}>voice-clone guide</a> is the method, written out. Read it first if you want the reasoning. The steps themselves stay this plain.</p>
+    {preorder && (
+      <p class="kit-cta">
+        <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">{buttonLabel}</a>
+      </p>
+    )}
+
+    <h2 id="why-a-kit">Why a magnet is harder to forget than a good intention</h2>
+    <p>A plan you read once is easy to drop when the voice sounds right. A card in a wallet, and a magnet at eye level, are the same three lines sitting where the household already looks.</p>
+    <p>That is the job of the kit. It helps a family agree on the plan and practice it. It does not do the hanging-up for you. The cards are a convenience. Paper you already own is enough.</p>
+
+    <h2 id="contents">What is in the box, and why each piece is there</h2>
+    <p>Four things. Each one has a job.</p>
     <ol>
-      <li>4 write-in family code-word wallet cards.</li>
-      <li>A large-print fridge magnet with the call-back steps.</li>
-      <li>6 sliding webcam covers.</li>
-      <li>A setup card with a QR code to this site’s <a href={guide}>voice-clone guide</a>.</li>
+      <li>
+        <strong>4 write-in family code-word wallet cards.</strong>
+        Four, so a parent and an adult child can each carry one, and you still have a spare. They arrive blank. You write a word you chose together. A printed word we picked would be our word, not yours.
+      </li>
+      <li>
+        <strong>A large-print fridge magnet with the call-back steps.</strong>
+        Large print, because the person who needs the lines may be scared, and may not be wearing their glasses. The lines are the method: hang up, call back, ask the code word.
+      </li>
+      <li>
+        <strong>6 sliding webcam covers.</strong>
+        Six, so a laptop and a few other cameras in the house can each have one. A cover is a slide you close over a lens. It is a physical object. It is not a fix for a copied voice.
+      </li>
+      <li>
+        <strong>A setup card with a QR code to this site’s <a href={guide}>voice-clone guide</a>.</strong>
+        The code is in the box. It opens the free guide on this site. It is not a code that arrives in a text or an email.
+      </li>
     </ol>
     <figure class="kit-figure">
       <img
@@ -122,19 +161,70 @@ const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
         loading="lazy"
         decoding="async"
       />
-      <figcaption>{mockupCaption}</figcaption>
+      <figcaption>The magnet and a code-word card, where a household already looks. {mockupCaption}</figcaption>
     </figure>
+    <p>Write the code word on the card. Do not type it into a website, a chat, or an email.</p>
+    {preorder && (
+      <p class="kit-cta">
+        <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">{buttonLabel}</a>
+      </p>
+    )}
 
-    <h2 id="what-it-is-for">What the kit is for</h2>
+    <h2 id="who">Who this is for</h2>
+    <p>Two households keep showing up in this problem.</p>
+    <p>You are the adult child. Your mother or your father would send money because a voice sounded like you, or like a grandchild. You want the word agreed on before that call, not during it.</p>
+    <p>Or you are the parent of a teenager. They answer unknown numbers. You want the same three lines in the house, in print big enough to read from the doorway.</p>
+    <p>If you are neither, the <a href={guide}>guide</a> is still yours. The kit is optional.</p>
+
+    <h2 id="price">What ${safetyKit.price.toFixed(2)} buys</h2>
     <p>
-      A family can agree, ahead of time, on how to verify a call or a message. That agreement is the point of the <a href={guide}>voice-clone guide</a>: hang up, and call back on a number you already had. You can do that with no purchase.
+      ${safetyKit.price.toFixed(2)}, plus sales tax where applicable. Free US shipping. US shipping addresses only. Quantity 1–5.
+      That is about one family dinner: the people you are looking after, fed once. We are not going to invent a higher price so this one looks smaller. The number is the number.
     </p>
+    <p>{cardStatementNote}</p>
+    {preorder && (
+      <p class="kit-cta">
+        <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">{buttonLabel}</a>
+      </p>
+    )}
+
+    <h2 id="guarantee">The guarantee is the refund, before it ships</h2>
     <p>
-      The cards are blank, so you can write in a code word you choose together. They are a convenience, something to keep in a wallet. The magnet is large print, and it carries those call-back steps where the household can see them. The setup card’s QR code opens the guide on this site. It is not a code that arrives in a text or an email. The six webcam covers are sliding covers you can close over a camera.
+      Pre-order: ships within 4-6 weeks. Full refund anytime before it ships.
+      Email <a href="/contact/">{site.url}/contact/</a> and include the name and email used at checkout. The <a href="/refunds/">refund policy</a> is that sentence, and nothing sneaky beside it.
     </p>
-    <p>
-      Write the code word on the card. Do not type it into a website, a chat, or an email.
-    </p>
+    <p>That promise is about the money and the ship date. It is not a promise about any particular call. The kit helps a family agree on a plan and practice it. The hanging-up is still yours.</p>
+    {preorder && (
+      <p class="kit-cta">
+        <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">{buttonLabel}</a>
+      </p>
+    )}
+
+    <h2 id="faq">Questions worth asking before you pay</h2>
+    <h3>What does the kit do when a call asks for money?</h3>
+    <p>It gives the household a word and the three lines, in a wallet and on the fridge, so you can practice them before you need them. Hang up. Call back on a saved number. Ask the code word. The <a href={guide}>guide</a> is the same method, free.</p>
+    <h3>Can we do this without buying anything?</h3>
+    <p>Yes. Agree on a word. Write the three lines on paper. Put the paper where you will see it. The kit is a convenience if you want the cards and the magnet made.</p>
+    <h3>When does a pre-order ship, and when can I have the money back?</h3>
+    <p>Pre-orders ship within 4-6 weeks. You can have a full refund anytime before it ships, through the <a href="/contact/">contact page</a>.</p>
+    <h3>Where does the code word live?</h3>
+    <p>On the card you write. Not in our checkout, and not in an email. Do not send the word to this desk.</p>
+    <h3>Is this for a household that is not a parent or an adult child?</h3>
+    <p>The plan fits any two people who would recognize each other’s voices. The kit is packed with those two crowds in mind: adult children with aging parents, and parents of teens.</p>
+
+    <div class="kit-ps" id="ps">
+      <h2>P.S.</h2>
+      <p>
+        The Family AI Safety Kit is ${safetyKit.price.toFixed(2)}, plus sales tax where applicable, with free US shipping to US addresses only. Quantity 1–5. It ships within 4-6 weeks. Full refund anytime before it ships.
+        Inside: 4 write-in family code-word wallet cards, a large-print fridge magnet with the call-back steps, 6 sliding webcam covers, and a setup card with a QR code to the free <a href={guide}>voice-clone guide</a>.
+        The kit helps your household agree on the plan and practice it. The plan itself does not require a purchase.
+      </p>
+      {preorder && (
+        <p class="kit-cta">
+          <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">{buttonLabel}</a>
+        </p>
+      )}
+    </div>
 
     <h2 id="a-note-on-advice">A note on advice</h2>
     <p>
