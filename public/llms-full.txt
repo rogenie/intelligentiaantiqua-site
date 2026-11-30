@@ -114,6 +114,32 @@ Sources:
 - International AI Safety Report 2026 (International AI Safety Report): https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf
 - Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (National Institute of Standards and Technology): https://doi.org/10.6028/NIST.AI.600-1
 
+## Super Intelligence (AI) holiday shopping scams: check the store before you pay
+
+https://intelligentiaantiqua.com/articles/ai-holiday-shopping-scams/
+
+Fake SI (AI) shops, photos, and reviews can look finished. Check the store, and approve any purchase an assistant wants to make.
+
+Key takeaways:
+
+- Microsoft says a fraudulent online shop can be set up in minutes, with generated photos, descriptions, and reviews.
+- A September 2026 test found shopping assistants sometimes named a risky site and often did not warn. You still approve the purchase.
+- Type the store's address yourself, look for a phone number and a street address, and pay with a credit card if you pay.
+
+Sources:
+
+- Cyber Signals Issue 9: AI-powered deception (Microsoft Security): https://www.microsoft.com/en-us/security/blog/2025/04/16/cyber-signals-issue-9-ai-powered-deception-emerging-fraud-threats-and-countermeasures/
+- How to verify AI shopping deals to avoid scams (CNBC): https://www.cnbc.com/2026/11/20/ai-holiday-shopping-scams.html
+- Attorney General James Issues Tips for New Yorkers to Avoid Holiday Shopping Scams (New York Attorney General): https://ag.ny.gov/press-release/2026/attorney-general-james-issues-tips-new-yorkers-avoid-holiday-shopping-scams
+- How to spot online shopping scams like 'bogus boutiques' and AI-generated product images (MarketWatch via Morningstar): https://www.morningstar.com/news/marketwatch/2026112984/how-to-spot-online-shopping-scams-like-bogus-boutiques-and-ai-generated-product-images
+- Is this product AI? Four questions to ask yourself before buying a Black Friday deal (PolitiFact): https://politifact.com/article/2026/nov/24/ai-scams-black-friday-deals/
+- About a third of Americans say they've had an online shopping scam happen to them (Pew Research Center): https://www.pewresearch.org/short-reads/2025/11/19/about-a-third-of-americans-say-theyve-had-an-online-shopping-scam-happen-to-them/
+- Buying From an Online Marketplace (Federal Trade Commission): https://web.archive.org/web/20261109010458/https://consumer.ftc.gov/articles/buying-online-marketplace
+- ReportFraud (Federal Trade Commission): https://reportfraud.ftc.gov/
+- AI search is recommending fake retail websites (Podqi): https://podqi.com/research/ai-search-brand-risk
+- AI chatbots are recommending fake retail websites, study finds (The Verge): https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations
+- Your AI shopping agent may not spot a fake online store this Black Friday (CBS News): https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/
+
 ## What does alignment mean for Super Intelligence (AI)?
 
 https://intelligentiaantiqua.com/articles/what-alignment-means/

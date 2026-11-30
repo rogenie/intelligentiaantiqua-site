@@ -54,7 +54,13 @@ export const glossary: GlossaryTerm[] = [
       'The International AI Safety Report 2026 defines automation bias as the tendency to rely on automated systems, including AI systems, without enough scrutiny of their outputs.',
     sourceTitle: report,
     sourceUrl: reportUrl,
-    related: [{ label: 'How to use a Super Intelligence (AI) assistant safely', href: '/articles/how-to-use-an-ai-assistant/' }],
+    related: [
+      { label: 'How to use a Super Intelligence (AI) assistant safely', href: '/articles/how-to-use-an-ai-assistant/' },
+      {
+        label: 'Super Intelligence (AI) holiday shopping scams: check the store before you pay',
+        href: '/articles/ai-holiday-shopping-scams/',
+      },
+    ],
   },
   {
     id: 'confabulation',

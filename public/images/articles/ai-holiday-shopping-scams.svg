@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="64" y="118" width="250" height="150" fill="#fbf7f0" stroke="#241e18" stroke-width="2"/>
+  <path d="M64 118 L189 62 L314 118" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="164" y="188" width="50" height="80" fill="#f4efe6" stroke="#6b3a24" stroke-width="2"/>
+  <text x="84" y="168" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="22">Half off</text>
+  <rect x="400" y="118" width="300" height="150" fill="#e7efe9" stroke="#1d4a38" stroke-width="2"/>
+  <text x="428" y="178" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">You approve</text>
+  <text x="428" y="218" fill="#1d4a38" font-family="Palatino, Georgia, serif" font-size="24">the payment</text>
+  <text x="48" y="340" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">A finished shop is not a check.</text>
+  <text x="48" y="388" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">Type the address. Then decide.</text>
+</svg>
