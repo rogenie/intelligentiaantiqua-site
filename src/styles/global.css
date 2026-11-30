@@ -27,23 +27,25 @@
   color-scheme: light;
 }
 
-:root[data-theme="dark"] {
-  --bg: #14110e;
-  --surface: #221c17;
-  --ink: #f4efe6;
-  --muted: #d2c4b4;
-  --heading: #f4efe6;
-  --link: #e2c39a;
-  --warn: #f0b09a;
-  --warn-bg: #3a241c;
-  --note-bg: #1c2a24;
-  --bronze-bg: #3a2a1e;
-  --line: #3a322a;
-  --header: #1a1612;
-  --focus: #e2c39a;
-  --soft: #1c2a24;
-  --on-stone-muted: #d2c4b4;
-  color-scheme: dark;
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #14110e;
+    --surface: #221c17;
+    --ink: #f4efe6;
+    --muted: #d2c4b4;
+    --heading: #f4efe6;
+    --link: #e2c39a;
+    --warn: #f0b09a;
+    --warn-bg: #3a241c;
+    --note-bg: #1c2a24;
+    --bronze-bg: #3a2a1e;
+    --line: #3a322a;
+    --header: #1a1612;
+    --focus: #e2c39a;
+    --soft: #1c2a24;
+    --on-stone-muted: #d2c4b4;
+    color-scheme: dark;
+  }
 }
 
 *,
@@ -161,6 +163,12 @@ a:hover { text-decoration-thickness: 2px; }
 
 .primary-nav > a[aria-current="page"] { box-shadow: inset 0 -2px 0 #e2c39a; }
 
+.primary-nav > a.nav-accent {
+  box-shadow: inset 0 -2px 0 rgba(226, 195, 154, 0.55);
+}
+
+.primary-nav > a.nav-accent[aria-current="page"] { box-shadow: inset 0 -2px 0 #e2c39a; }
+
 .topics { position: relative; }
 
 .topics summary {
@@ -209,20 +217,6 @@ a:hover { text-decoration-thickness: 2px; }
     box-shadow: 0 16px 40px rgba(28, 22, 18, 0.16);
   }
 }
-
-.theme-toggle {
-  min-height: 44px;
-  border: 1px solid rgba(244, 239, 230, 0.45);
-  background: transparent;
-  color: var(--header-text);
-  font: inherit;
-  font-family: var(--sans);
-  font-weight: 650;
-  padding: 0 0.9rem;
-  cursor: pointer;
-}
-
-.theme-toggle:hover { border-color: #e2c39a; color: #e2c39a; }
 
 main { padding: 1.5rem 0 3.5rem; }
 
@@ -291,7 +285,9 @@ h1 {
   border-color: var(--heading);
 }
 
-:root[data-theme="dark"] .button-secondary { color: var(--ink); border-color: var(--ink); }
+@media (prefers-color-scheme: dark) {
+  .button-secondary { color: var(--ink); border-color: var(--ink); }
+}
 
 .button-secondary:hover { background: var(--soft); text-decoration: none; }
 
@@ -644,7 +640,7 @@ th { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; text-
 }
 
 @media print {
-  .site-header, .site-footer, .theme-toggle, .toc, .newsletter, .next-step { display: none !important; }
+  .site-header, .site-footer, .toc, .newsletter, .next-step { display: none !important; }
   body { background: white; color: black; }
   a { color: black; }
 }
