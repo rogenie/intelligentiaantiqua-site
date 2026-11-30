@@ -36,6 +36,7 @@ export function safetyKitProduct() {
     name: 'Family AI Safety Kit',
     description:
       '4 write-in family code-word wallet cards, a large-print fridge magnet with the call-back steps, 6 sliding webcam covers, and a setup card with a QR code to the site guide. It helps a family agree on a plan to verify calls and messages.',
+    image: absoluteUrl('/images/safety-kit/safety-kit-flatlay.webp'),
     brand: {
       '@type': 'Brand',
       name: site.name,

@@ -25,8 +25,22 @@ const graph = buildGraph({
 });
 if (product) graph.push(product);
 const guide = '/articles/ai-scams-voice-clones-and-deepfakes/';
+const flatlay = '/images/safety-kit/safety-kit-flatlay.webp';
+const flatlayAlt =
+  'Open brown Family AI Safety Kit box with a gold owl, four write-in cards labeled Our family code word, a cream magnet that says Hang up, Call back, Ask the code word, six black sliding webcam covers, and a setup card with a QR code, laid on linen.';
+const fridgeAlt =
+  'A cream magnet on a white refrigerator that says Hang up, Call back, Ask the code word, next to a hand holding a write-in card labeled Our family code word, with a child’s drawing on the fridge door.';
+const mockupCaption = 'Product mockup; final printed kit may vary slightly.';
 ---
-<Base title={`${pageName} · ${site.name}`} description={description} graph={graph}>
+<Base
+  title={`${pageName} · ${site.name}`}
+  description={description}
+  image={flatlay}
+  imageAlt={flatlayAlt}
+  imageWidth={1152}
+  imageHeight={864}
+  graph={graph}
+>
   <Breadcrumbs items={crumbs} />
   <header class="page-header">
     <p class="kicker">{listed ? 'Our product' : preorder ? 'A plan, not a promise' : 'Coming soon'}</p>
@@ -44,7 +58,51 @@ const guide = '/articles/ai-scams-voice-clones-and-deepfakes/';
     <p>
       How we keep that interest separate from the guides is on the <a href="/about/#funding">about page</a> and the <a href="/affiliate-disclosure/">affiliate disclosure</a>.
     </p>
-
+  </div>
+  <div class="kit-hero">
+    <figure class="kit-figure">
+      <img
+        src={flatlay}
+        srcset="/images/safety-kit/safety-kit-flatlay-640.webp 640w, /images/safety-kit/safety-kit-flatlay.webp 1152w"
+        sizes="(min-width: 860px) 36rem, calc(100vw - 2rem)"
+        alt={flatlayAlt}
+        width="1152"
+        height="864"
+        fetchpriority="high"
+        decoding="async"
+      />
+      <figcaption>{mockupCaption}</figcaption>
+    </figure>
+    <div class="kit-offer">
+      <h2 id="availability">{listed ? 'Where the kit is listed' : preorder ? 'Pre-order' : 'Availability'}</h2>
+      {listed ? (
+        <>
+          <p>The kit is listed on Amazon. This page does not show a price.</p>
+          <p>
+            <a href={amazonUrl} rel="sponsored nofollow noopener noreferrer">View on Amazon</a>
+          </p>
+        </>
+      ) : preorder ? (
+        <>
+          <div class="preorder-offer">
+            <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">Pre-order now: ${safetyKit.price.toFixed(2)}, free US shipping</a>
+            <p>
+              Pre-order: ships within 4-6 weeks. Full refund anytime before it ships; contact us at <a href="/contact/">{site.url}/contact/</a>.
+            </p>
+          </div>
+          <p>{cardStatementNote}</p>
+          <p>Plus sales tax where applicable. Free US shipping. US shipping addresses only. Quantity 1–5.</p>
+          <p>The <a href="/refunds/">refund policy</a> is a full refund anytime before the order ships.</p>
+        </>
+      ) : (
+        <>
+          <p>This kit is coming soon, and it is not yet for sale. This page has no price and no buy link.</p>
+          <p>The waitlist opens soon.</p>
+        </>
+      )}
+    </div>
+  </div>
+  <div class="prose">
     <h2 id="contents">What is in the box</h2>
     <p>The kit contains four things:</p>
     <ol>
@@ -53,6 +111,19 @@ const guide = '/articles/ai-scams-voice-clones-and-deepfakes/';
       <li>6 sliding webcam covers.</li>
       <li>A setup card with a QR code to this site’s <a href={guide}>voice-clone guide</a>.</li>
     </ol>
+    <figure class="kit-figure">
+      <img
+        src="/images/safety-kit/safety-kit-fridge.webp"
+        srcset="/images/safety-kit/safety-kit-fridge-640.webp 640w, /images/safety-kit/safety-kit-fridge.webp 1152w"
+        sizes="(min-width: 700px) 40rem, calc(100vw - 2rem)"
+        alt={fridgeAlt}
+        width="1152"
+        height="864"
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption>{mockupCaption}</figcaption>
+    </figure>
 
     <h2 id="what-it-is-for">What the kit is for</h2>
     <p>
@@ -64,33 +135,6 @@ const guide = '/articles/ai-scams-voice-clones-and-deepfakes/';
     <p>
       Write the code word on the card. Do not type it into a website, a chat, or an email.
     </p>
-
-    <h2 id="availability">{listed ? 'Where the kit is listed' : preorder ? 'Pre-order' : 'Availability'}</h2>
-    {listed ? (
-      <>
-        <p>The kit is listed on Amazon. This page does not show a price.</p>
-        <p>
-          <a href={amazonUrl} rel="sponsored nofollow noopener noreferrer">View on Amazon</a>
-        </p>
-      </>
-    ) : preorder ? (
-      <>
-        <div class="preorder-offer">
-          <a class="button button-primary" href={preorderUrl} rel="noopener noreferrer">Pre-order now: ${safetyKit.price.toFixed(2)}, free US shipping</a>
-          <p>
-            Pre-order: ships within 4-6 weeks. Full refund anytime before it ships; contact us at <a href="/contact/">{site.url}/contact/</a>.
-          </p>
-        </div>
-        <p>{cardStatementNote}</p>
-        <p>Plus sales tax where applicable. Free US shipping. US shipping addresses only. Quantity 1–5.</p>
-        <p>The <a href="/refunds/">refund policy</a> is a full refund anytime before the order ships.</p>
-      </>
-    ) : (
-      <>
-        <p>This kit is coming soon, and it is not yet for sale. This page has no price and no buy link.</p>
-        <p>The waitlist opens soon.</p>
-      </>
-    )}
 
     <h2 id="a-note-on-advice">A note on advice</h2>
     <p>
