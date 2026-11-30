@@ -538,6 +538,14 @@ h1 {
 
 .kit-offer p { margin: 0.75rem 0; }
 
+.kit-cta { margin: 1.5rem 0; }
+
+.kit-ps {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
 .prose .kit-figure { margin: 1.2rem 0 1.4rem; }
 
 .product-disclosure {
