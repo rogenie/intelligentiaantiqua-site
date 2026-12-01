@@ -712,8 +712,8 @@ function checkSafetyKitPage() {
   const contact = fs.readFileSync(path.join(root, 'src/pages/contact.astro'), 'utf8');
   if (!contact.includes('Orders and refunds')) errors.push('contact page must include an Orders and refunds section');
   if (!contact.includes('/refunds/')) errors.push('contact page must link to /refunds/');
-  if (!contact.includes('hello@intelligentiaantiqua.com') && !contact.includes('site.email')) {
-    errors.push('contact page must show hello@intelligentiaantiqua.com');
+  if (!contact.includes('secure@intelligentiaantiqua.com') && !contact.includes('site.email')) {
+    errors.push('contact page must show secure@intelligentiaantiqua.com');
   }
   for (const rel of ['src/pages/about.astro', 'src/pages/affiliate-disclosure.astro', 'src/pages/editorial-policy.astro']) {
     const text = fs.readFileSync(path.join(root, rel), 'utf8');

@@ -8,7 +8,7 @@ export const site = {
   founder: 'Creator Rogenie',
   description:
     'Intelligentia Antiqua explains Super Intelligence (SI), still widely called AI, in plain English for beginners, with a source on every factual claim.',
-  email: 'hello@intelligentiaantiqua.com',
+  email: 'secure@intelligentiaantiqua.com',
   repo: 'https://github.com/rogenie/intelligentiaantiqua-site',
   author: 'Intelligentia Antiqua Research Desk',
   policiesUpdated: '2026-11-20',

@@ -67,7 +67,7 @@ GitHub’s own steps: [Managing a custom domain for your GitHub Pages site](http
 
 - Search Console: add the property `https://intelligentiaantiqua.com`, then put the verification token in the GitHub repository variable `PUBLIC_GOOGLE_SITE_VERIFICATION`. The next deploy prints it as a meta tag. The slot is `src/layouts/Base.astro`.
 - Analytics: nothing is installed. When you want a tag, add it in `src/components/AnalyticsSlot.astro` and update the privacy policy in the same change, before the script ships.
-- Email: the site names `hello@intelligentiaantiqua.com`. Create that mailbox, or change the address in `src/data/site.ts` and the pages that use it.
+- Email: the site names `secure@intelligentiaantiqua.com`. Create that mailbox, or change the address in `src/data/site.ts` and the pages that use it.
 - About page: Intelligentia Antiqua is published by 9nth Dimension. The company name is `company` in `src/data/site.ts`.
 - Newsletter: the placeholder does not collect addresses. Wiring it up is a later project, and it needs a privacy-policy edit first.
 - The Family AI Safety Kit pre-order is `/safety-kit/`. Price, the Stripe link, shipping, and the ship window live in `src/data/site.ts`. Refunds are `/refunds/`.
@@ -79,5 +79,5 @@ The Pages API already reports **Source: GitHub Actions** (`build_type: workflow`
 1. In **Settings > Pages**, confirm Source stays **GitHub Actions** after the first deploy. If the screen still says “Deploy from a branch,” switch it.
 2. Turn on **Enforce HTTPS** now that the certificate is approved.
 3. Verify the site in Search Console and set the repository variable `PUBLIC_GOOGLE_SITE_VERIFICATION`.
-4. Create the mailbox `hello@intelligentiaantiqua.com`.
+4. Create the mailbox `secure@intelligentiaantiqua.com`.
 5. Read the three starter guides against their sources before you merge them. CI cannot do that part.
