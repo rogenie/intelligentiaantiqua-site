@@ -140,6 +140,27 @@ Sources:
 - AI chatbots are recommending fake retail websites, study finds (The Verge): https://www.theverge.com/ai-artificial-intelligence/1032020/gemini-chatgpt-perplexity-shopping-test-risky-fake-websites-citations
 - Your AI shopping agent may not spot a fake online store this Black Friday (CBS News): https://www.cbsnews.com/news/black-friday-ai-shopping-agents-fake-online-stores/
 
+## Why Super Intelligence (AI) chatbots make things up
+
+https://intelligentiaantiqua.com/articles/why-ai-makes-things-up/
+
+Why a Super Intelligence (SI) chatbot, still called AI, can sound sure and be wrong, and the checks to run before you act.
+
+Key takeaways:
+
+- A hallucination is inaccurate or misleading information that a system presents as a fact. NIST’s word for that failure is confabulation.
+- The model predicts a likely next word. A search tool can fetch pages, and the citation can still be wrong.
+- In Mata v. Avianca, lawyers filed ChatGPT citations for opinions that do not exist. Open the source before you act.
+
+Sources:
+
+- Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (National Institute of Standards and Technology): https://doi.org/10.6028/NIST.AI.600-1
+- International AI Safety Report 2026 (International AI Safety Report): https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf
+- Mata v. Avianca, Inc., Opinion and Order on Sanctions (S.D.N.Y. June 22, 2023) (U.S. District Court for the District of Connecticut): https://www.ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf
+- Does ChatGPT tell the truth? (OpenAI Help Center): https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth
+- Searching the web with ChatGPT (OpenAI Help Center): https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt
+- WHO releases AI ethics and governance guidance for large multi-modal models (World Health Organization): https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models
+
 ## What does alignment mean for Super Intelligence (AI)?
 
 https://intelligentiaantiqua.com/articles/what-alignment-means/

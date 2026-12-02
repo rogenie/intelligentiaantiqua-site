@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="24" y="36" fill="#6b3a24" font-family="Georgia, serif" font-size="16">Predicts</text>
+  <rect x="24" y="52" width="210" height="150" fill="#f4efe6" stroke="#241e18" stroke-width="2"/>
+  <text x="40" y="88" fill="#1c1612" font-family="Georgia, serif" font-size="16">likely</text>
+  <text x="40" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="16">next</text>
+  <text x="40" y="144" fill="#1c1612" font-family="Georgia, serif" font-size="16">word</text>
+  <text x="40" y="180" fill="#4a433c" font-family="Georgia, serif" font-size="14">A fluent sentence.</text>
+  <path d="M246 124 H286" stroke="#6b3a24" stroke-width="3"/>
+  <text x="300" y="36" fill="#1d4a38" font-family="Georgia, serif" font-size="16">Looks up</text>
+  <rect x="300" y="52" width="196" height="150" fill="#e7efe9" stroke="#1d4a38" stroke-width="2"/>
+  <text x="316" y="96" fill="#1c1612" font-family="Georgia, serif" font-size="16">A separate</text>
+  <text x="316" y="124" fill="#1c1612" font-family="Georgia, serif" font-size="16">document.</text>
+  <text x="316" y="168" fill="#4a433c" font-family="Georgia, serif" font-size="14">Open it before</text>
+  <text x="316" y="188" fill="#4a433c" font-family="Georgia, serif" font-size="14">you use the claim.</text>
+  <text x="24" y="240" fill="#4a433c" font-family="Georgia, serif" font-size="15">The model continues a sentence. A search tool</text>
+  <text x="24" y="262" fill="#4a433c" font-family="Georgia, serif" font-size="15">can fetch a page. The page still has to be read.</text>
+</svg>
