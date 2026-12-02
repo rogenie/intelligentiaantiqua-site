@@ -1,0 +1,183 @@
+---
+title: "Why Super Intelligence (AI) chatbots make things up"
+description: "Why a Super Intelligence (SI) chatbot, still called AI, can sound sure and be wrong, and the checks to run before you act."
+slug: why-ai-makes-things-up
+pillar: using-assistants
+tags:
+  - beginners
+  - assistants
+publishDate: 2026-12-02
+updatedDate: 2026-12-02
+author: Intelligentia Antiqua Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/why-ai-makes-things-up.svg"
+featuredImageAlt: "A parchment card with a polished chat sentence naming a case and a quote, beside a separate document marked as a page that does not open."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "A hallucination is inaccurate or misleading information that a system presents as a fact. NIST’s word for that failure is confabulation."
+  - "The model predicts a likely next word. A search tool can fetch pages, and the citation can still be wrong."
+  - "In Mata v. Avianca, lawyers filed ChatGPT citations for opinions that do not exist. Open the source before you act."
+sources:
+  - title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile"
+    url: "https://doi.org/10.6028/NIST.AI.600-1"
+    publisher: "National Institute of Standards and Technology"
+    accessed: "2026-12-02"
+  - title: "International AI Safety Report 2026"
+    url: "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf"
+    publisher: "International AI Safety Report"
+    accessed: "2026-12-02"
+  - title: "Mata v. Avianca, Inc., Opinion and Order on Sanctions (S.D.N.Y. June 22, 2023)"
+    url: "https://www.ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf"
+    publisher: "U.S. District Court for the District of Connecticut"
+    accessed: "2026-12-02"
+  - title: "Does ChatGPT tell the truth?"
+    url: "https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth"
+    publisher: "OpenAI Help Center"
+    accessed: "2026-12-02"
+  - title: "Searching the web with ChatGPT"
+    url: "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+    publisher: "OpenAI Help Center"
+    accessed: "2026-12-02"
+  - title: "WHO releases AI ethics and governance guidance for large multi-modal models"
+    url: "https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models"
+    publisher: "World Health Organization"
+    accessed: "2026-12-02"
+faq:
+  - question: "Is a hallucination the same thing as a lie?"
+    answer: "No. NIST’s word is confabulation: confidently stated content that is erroneous or false. The model predicts a likely next word, and a likely sentence can be false. NIST notes that “hallucination” can attribute human traits to a machine."
+  - question: "Does web search stop a made-up citation?"
+    answer: "No. OpenAI says search citations can be incomplete, outdated, or incorrect. The 2026 safety report says retrieval can reduce hallucinations and still does not ensure the reliability critical settings need. Open the link."
+  - question: "Can I use a chatbot for a medical, legal, or money decision?"
+    answer: "Do not let the chat be the decision. The 2026 safety report says human verification remains necessary in medicine and finance. WHO warns that false statements could harm health decisions. A federal court sanctioned lawyers who filed citations ChatGPT invented."
+howTo:
+  name: "How to check a Super Intelligence (AI) reply before you use it"
+  description: "Open the cited source, compare a second document, use search when the fact must be current, and keep a sentence only when a document supports it."
+  steps:
+    - name: "Open the source the reply names"
+      text: "Ask for the source, then open it. If the page does not open, or it is a different document, drop the claim."
+    - name: "Compare one claim with a second document"
+      text: "Check the sentence you might act on in a source that did not write the reply. Keep the claim only when that source supports it."
+    - name: "Use search for a current fact, then open the link"
+      text: "On ChatGPT, choose Web search when the fact has to be current. OpenAI says the citation can still be incomplete, outdated, or incorrect, so open it."
+    - name: "Ask again in different words"
+      text: "If the two replies disagree, keep neither sentence until a document supports one of them."
+---
+
+import Figure from '../../components/Figure.astro';
+
+You asked for a source. The reply came back with a name, a court, and a quote, in a voice that has never been embarrassed.
+
+That polish is the pitch. A person who cites that cleanly has opened a document. This machine produced a likely sentence. In <a href="https://www.ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf">Mata v. Avianca</a>, a federal court found that lawyers had filed opinions that do not exist, with fake quotes and citations created by ChatGPT.
+
+The tool is <a href="/glossary/#super-intelligence">Super Intelligence (SI), still widely called AI</a>. ChatGPT keeps its product name. This page names the failure, shows why a likely sentence is not a looked-up fact, and gives the checks to run before you act.
+
+## What is a hallucination, in plain English?
+
+A hallucination is inaccurate or misleading information that an SI system presents as a fact.
+
+That is the glossary definition in the <a href="https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf">International AI Safety Report 2026</a>. The same report says general-purpose systems still sometimes generate false information. Even systems that handle complex tasks well may generate non-existent citations, biographies, or facts. The report also says they can produce inconsistent outputs even when the input is identical or similar.
+
+<a href="https://doi.org/10.6028/NIST.AI.600-1">NIST’s Generative AI Profile</a> uses a mechanical word for the same failure: <a href="/glossary/#confabulation">confabulation</a>. It means confidently stated content that is erroneous or false. NIST includes a reply that diverges from what you typed, and a reply that contradicts something already said in the same conversation. A footnote records that some commenters have noted the words “hallucination” and “fabrication” anthropomorphize these systems, which can attribute human characteristics to a machine. The <a href="/glossary/#hallucination">glossary</a> keeps both words, next to the documents.
+
+The everyday word is fine in conversation. The machine is not a person who saw something that was not there. It produced a sentence.
+
+## Why does the chatbot sound sure when it is guessing?
+
+The reply sounds sure because the model predicts a likely next word, and a likely sentence can be a false one.
+
+NIST says confabulation is a natural result of the design. Generative models produce outputs that approximate the statistical distribution of their training data. A <a href="/glossary/#large-language-model">large language model</a> predicts the next token or word. That step can land on a true sentence. It can also land on a sentence that is factually wrong, or that fights an earlier sentence in the same reply. NIST says the risk shows up when a person believes the false content, often because it sounds confident, and then acts on it. The output can also include made-up logic or citations that seem to justify the answer, including a chain of steps for an answer that is itself wrong. The longer definition of the machine, before this failure, is <a href="/articles/what-is-ai/">What is Super Intelligence (AI)?</a>
+
+<a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">OpenAI’s help page</a> says the same thing from the product side. ChatGPT builds a response from patterns in the data it was trained on. It can sound confident when it is wrong. OpenAI’s examples include incorrect definitions, dates, or facts, and fabricated quotes, studies, citations, or references to sources that do not exist. OpenAI’s line is that confidence is not reliability. The models’ training also stops at a knowledge cutoff: without a tool, the reply does not include events after that cutoff.
+
+A search tool is a separate connection. OpenAI says ChatGPT does not search the web unless specific tools are enabled, and that those tools are on for all of its models by default. Without search, the reply rests on training. With search, or with the tool OpenAI calls deep research, ChatGPT can reach web pages and cite them. The citation is still a claim. <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt">OpenAI’s search article</a> says results and citations can be incomplete, outdated, or incorrect.
+
+The 2026 safety report describes the builder’s version of that connection. Retrieval-augmented generation supplements a response with text retrieved from an outside store. The report says this can reduce hallucinations. It also says current techniques can lower failure rates and still do not ensure the reliability critical settings need.
+
+<Figure
+  src="/diagrams/why-ai-next-word-versus-source.svg"
+  width={520}
+  height={300}
+  alt="Two columns: a chain of likely next words forming a fluent sentence, and a separate document that states a fact only after someone opens it."
+  caption="NIST’s point: the model predicts the next word. A search tool can fetch a page. The page still has to be opened."
+/>
+
+Another product will name the switch differently. Believe that product’s own page. The shape stays: a likely sentence on one side, a document on the other.
+
+## What did a court do when lawyers filed invented cases?
+
+A federal court sanctioned lawyers who filed non-existent opinions, with fake quotes and citations, that ChatGPT had created.
+
+The opinion is <a href="https://www.ctd.uscourts.gov/sites/default/files/Mata-v.-Avianca.pdf">Mata v. Avianca, Inc.</a>, No. 22-cv-1461, written by Judge P. Kevin Castel in the Southern District of New York and dated 22 June 2023. The copy linked here is the one posted by the U.S. District Court for the District of Connecticut. The court wrote that the lawyers abandoned their responsibilities when they submitted non-existent judicial opinions with fake quotes and citations created by ChatGPT. The people who filed them later acknowledged that decisions named in the brief, including “Varghese,” “Miller,” “Petersen,” “Shaboon,” “Martinez,” and “Durden,” were generated by ChatGPT and do not exist.
+
+The lawyer who used the tool testified that he falsely assumed ChatGPT was like a super search engine. He said he was operating under the false perception that it could not possibly be fabricating cases on its own. When he wrote the filing, he did not have the full text of any decision the chatbot had generated. He cited and quoted from excerpts. The court wrote that when he asked for case law and for specific holdings, the chatbot complied by making them up.
+
+The fake “Varghese” opinion wore the costume of a real one: a court, judges’ names, a docket number, and a Federal Reporter citation. The reporter citation belonged to a different case, J.D. v Azar, 925 F.3d 1291 (D.C. Cir. 2019). The docket number belonged to another case. The Clerk of the Eleventh Circuit confirmed that the decision was not an authentic ruling of that court. The court also wrote that reading the opening of “Varghese” would have shown it was internally inconsistent.
+
+The opinion says there is nothing inherently improper about using a reliable artificial intelligence tool for assistance. Existing rules still give the lawyer the job of keeping the filing accurate. The court ordered a penalty of $5,000, imposed jointly and severally and paid into the registry of the court, plus letters to the client and to each judge named as an author of a fake opinion. It ordered that penalty after the lawyers stood by the fake opinions once the court had asked for the cases.
+
+The quote looked like a holding. The opinion was not there.
+
+## What are the warning signs in a reply?
+
+A warning sign is a confident tone, a source you cannot open, or a reply that contradicts itself or a second answer to the same question.
+
+NIST says people believe false content often because the response sounds confident, and that made-up citations can deepen that trust. <a href="https://help.openai.com/en/articles/8313428-does-chatgpt-tell-the-truth">OpenAI</a> lists fabricated quotes, studies, and citations among the failures, and says the model may express high confidence in an incorrect answer. The <a href="https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf">2026 safety report</a> says these systems produce inconsistent outputs even from identical or similar inputs. Two replies that disagree are that inconsistency on the screen. You still do not have a fact.
+
+The Mata filing is the same pattern in a courtroom. A complete-looking citation pointed at the wrong document. The passage fought itself. The lawyer had excerpts, not the opinion. Treat those as signs, in this order:
+
+1. The reply names a document, a quote, a study, or a number, and you have not opened it.
+2. The link fails, the page is a different document, or the page does not say what the reply claimed.
+3. The reply contradicts an earlier sentence, or a second asking of the question produces a different fact.
+4. The tone is calm and specific. Specific is a style. It is not a receipt.
+
+A sign is a reason to pause. It is not, by itself, proof that the sentence is false. The proof is the document.
+
+## How do you check a reply before you use it?
+
+Check the reply by opening the source it names, comparing one claim with a second document, and dropping any sentence those documents do not support.
+
+The habits below are the documents above, turned into a sequence a beginner can run. <a href="https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt">OpenAI</a> tells ChatGPT users to open a citation and check that the page supports the answer. NIST lists, among the checks for organizations, reviewing and verifying sources and citations in generative outputs. The <a href="https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf">safety report</a> says human verification remains necessary where an error can have grave consequences. The <a href="/articles/how-to-use-an-ai-assistant/">assistant guide</a> already covers what to leave out of the box. This page is only the check.
+
+Use this order:
+
+1. Ask for the source, then open it. On a ChatGPT reply that used web search, select the citation, or use View sources. If the page does not open, or it is a different document, drop the claim. In Mata v. Avianca, the filing quoted excerpts. The full opinions were not real.
+2. Check the one sentence you might act on in a source that did not write the reply. A page the chatbot cited is the first open. A second page, from an office, a journal, or the organization that owns the fact, is the comparison. Keep the claim only when that source supports it.
+3. When the fact has to be current, use a search-connected mode, then still open the link. On chatgpt.com, OpenAI says you can select + in the message box and choose Web search, type @ and choose Web search, or ask the chat to search in a follow-up. Search may also run on its own. OpenAI says the citation can be incomplete, outdated, or incorrect. The safety report says retrieval can reduce hallucinations and does not ensure the reliability critical settings need.
+4. Ask the question again in different words. The safety report says outputs can disagree even when the inputs are identical or similar. If the two replies disagree, keep neither sentence until a document supports one of them.
+
+<Figure
+  src="/diagrams/why-ai-open-the-citation.svg"
+  width={520}
+  height={300}
+  alt="Two columns: a citation and a quote whose page does not open, beside the same claim after a person opens a separate document that states the fact."
+  caption="Open the citation. In Mata v. Avianca, the quotes looked like holdings, and the opinions did not exist."
+/>
+
+A clearer question makes the job easier to see. It does not make the sentence true. That part lives in <a href="/articles/how-to-ask-a-clear-question/">How to ask a Super Intelligence (AI) assistant a clear question</a>.
+
+## When should you not let the chat decide?
+
+Do not let the chat decide a medical, legal, or money question. Those answers need the original document and a qualified person.
+
+The <a href="https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf">2026 safety report</a> says this unreliability makes it difficult to adopt these systems safely in high-stakes settings such as medicine and finance, where errors can have grave consequences, and human verification of the output remains necessary. The report’s name for trusting an automated output without enough scrutiny is <a href="/glossary/#automation-bias">automation bias</a>.
+
+On health, NIST’s example is a confabulated summary of patient information that could lead a doctor to the wrong diagnosis or the wrong treatment. The <a href="https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models">World Health Organization</a>, in its 18 January 2024 note on large multi-modal models, says there are documented risks of false, inaccurate, biased, or incomplete statements, which could harm people who use that information to make health decisions. WHO also says these models can encourage automation bias: errors get overlooked, or a hard choice gets handed to the model.
+
+On law, Mata v. Avianca is the documented case. The court said a reliable tool can assist. The filing still has to be accurate, and the citations in that filing were not. A chat reply is not a brief, a contract, or a lawyer.
+
+On money, stay with the report’s line. Finance is one of the settings where it says a person still has to verify the output. A chatbot paragraph is not an account statement, a tax filing, or a payment instruction.
+
+What you type is a separate problem. Health notes, account numbers, and someone else’s private papers have their own checklist in <a href="/articles/what-not-to-tell-ai-chatbots/">what you should never tell an SI (AI) chatbot</a>.
+
+## What should you read next?
+
+Read the clear-question guide next, because a check is easier when the question names the job, the reader, and the format.
+
+<p class="next-step"><a href="/articles/how-to-ask-a-clear-question/">Next: how to ask a clear question</a></p>
+
+The ordered path is on <a href="/start-here/">Start here</a>. The topic hub is <a href="/pillars/using-assistants/">Using Assistants</a>.
+
+## A note on advice
+
+This page is general education, not professional advice. It is not legal, medical, or financial advice, and it is not a recommendation to use any product. Read the <a href="/disclaimer/">full disclaimer</a>.
