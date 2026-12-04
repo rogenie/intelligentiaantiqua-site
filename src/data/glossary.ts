@@ -60,6 +60,10 @@ export const glossary: GlossaryTerm[] = [
         label: 'Super Intelligence (AI) holiday shopping scams: check the store before you pay',
         href: '/articles/ai-holiday-shopping-scams/',
       },
+      {
+        label: 'Super Intelligence (AI) investment scams: fake trading bots, celebrity ads, and relationship fraud',
+        href: '/articles/ai-investment-scams/',
+      },
     ],
   },
   {
@@ -86,6 +90,10 @@ export const glossary: GlossaryTerm[] = [
     sourceUrl: reportUrl,
     related: [
       { label: 'Super Intelligence (AI) scams: voice clones and deepfakes', href: '/articles/ai-scams-voice-clones-and-deepfakes/' },
+      {
+        label: 'Super Intelligence (AI) investment scams: fake trading bots, celebrity ads, and relationship fraud',
+        href: '/articles/ai-investment-scams/',
+      },
     ],
   },
   {
