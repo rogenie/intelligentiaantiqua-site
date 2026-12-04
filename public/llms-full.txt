@@ -2,6 +2,37 @@
 
 > Use these summaries with the linked pages. The pages, not this file, are the source of truth. Creator Rogenie is the founder. Updated dates are on each page. Articles are researched and drafted with automated tools, fact-checked in a second pass against primary sources, and must pass an automated quality gate before publishing. Corrections are welcome at https://intelligentiaantiqua.com/contact/.
 
+## Super Intelligence (AI) investment scams: fake trading bots, celebrity ads, and relationship fraud
+
+https://intelligentiaantiqua.com/articles/ai-investment-scams/
+
+Fake SI (AI) trading bots, celebrity investment ads, and pig butchering scams. Check the person before you send money.
+
+Key takeaways:
+
+- A trading bot, a celebrity clip, or a slow online friendship can each be the opening of an investment scam.
+- In 2025, the FBI’s IC3 logged 22,364 complaints that referenced AI, with adjusted losses of $893,346,472. Investment complaints in that set accounted for $632,041,188.
+- Look the person up on Investor.gov before you send money. Do not pay from the chat, the ad, or the app they sent.
+
+Sources:
+
+- 2025 Internet Crime Report (FBI Internet Crime Complaint Center): https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf
+- Artificial Intelligence (AI) and Investment Fraud: Investor Alert (Investor.gov, U.S. Securities and Exchange Commission): https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-alerts/artificial-intelligence-fraud
+- Customer Advisory: SI Won't Turn Trading Bots into Money Machines (Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/SITradingBots.html
+- Investor Alert: Relationship Investment Scams (Commodity Futures Trading Commission): https://www.cftc.gov/LearnAndProtect/AdvisoriesAndArticles/RelationshipInvestmentScam.html
+- Investor Alert: Relationship Investment Scams (FINRA): https://www.finra.org/investors/insights/relationship-investment-scams
+- Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud (FBI Internet Crime Complaint Center): https://www.ic3.gov/PSA/2024/PSA241203
+- AI is making financial scams harder to spot (ConsumerAffairs): https://www.consumeraffairs.com/news/ai-is-making-financial-scams-harder-to-spot-120126.html
+- Think before you trust: AI is making scams harder to spot (Ohio University): https://www.ohio.edu/news/2026/12/think-you-trust-ai-making-scams-harder-spot
+- CFTC’s Office of Customer Education and Outreach Releases New Advisory on Fraud Using Generative AI (Commodity Futures Trading Commission): https://www.cftc.gov/PressRoom/PressReleases/9056-25
+- Check Out Your Investment Professional (Investor.gov, U.S. Securities and Exchange Commission): https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/check-out-your-investment-professional
+- Contact Your Regulator (North American Securities Administrators Association): https://www.nasaa.org/contact-your-regulator/
+- ICANN Lookup (Internet Corporation for Assigned Names and Numbers): https://lookup.icann.org/
+- Report Suspected Securities Fraud or Wrongdoing (U.S. Securities and Exchange Commission): https://www.sec.gov/tcr
+- Submit a Tip (Commodity Futures Trading Commission): https://www.cftc.gov/complaint
+- Internet Crime Complaint Center (Federal Bureau of Investigation): https://www.ic3.gov/
+- ReportFraud (Federal Trade Commission): https://reportfraud.ftc.gov/
+
 ## Super Intelligence (AI) scams: voice clones and deepfakes
 
 https://intelligentiaantiqua.com/articles/ai-scams-voice-clones-and-deepfakes/
