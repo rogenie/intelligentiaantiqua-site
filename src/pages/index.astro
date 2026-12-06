@@ -3,7 +3,7 @@ import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import HeroIllustration from '../components/illustrations/HeroIllustration.astro';
 import PillarArt from '../components/illustrations/PillarArt.astro';
-import NewsletterPlaceholder from '../components/NewsletterPlaceholder.astro';
+import Newsletter from '../components/Newsletter.astro';
 import { pillars } from '../data/pillars';
 import { publishingStatement, site } from '../data/site';
 import { buildGraph } from '../lib/schema';
@@ -125,5 +125,5 @@ const description = 'Plain-English Super Intelligence (SI) for beginners, still 
     <p>{publishingStatement}</p>
     <p><a href="/editorial-policy/">Read the editorial policy</a></p>
   </section>
-  <NewsletterPlaceholder />
+  <Newsletter source="home" />
 </Base>

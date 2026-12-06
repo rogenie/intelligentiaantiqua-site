@@ -4,13 +4,16 @@ import Breadcrumbs from '../components/Breadcrumbs.astro';
 import { site } from '../data/site';
 import { buildGraph } from '../lib/schema';
 import { formatDate } from '../lib/format';
+import { newsletterLive } from '../lib/newsletter';
 
 const crumbs = [
   { label: 'Home', href: '/' },
   { label: 'Privacy', href: '/privacy/' },
 ];
 const updated = new Date(`${site.policiesUpdated}T00:00:00.000Z`);
-const description = 'Static pages, no analytics tag, and no newsletter form. A Family AI Safety Kit order is paid through Stripe.';
+const description = newsletterLive
+  ? 'Static pages and no analytics tag. Newsletter signups go to Kit. A Family AI Safety Kit order is paid through Stripe.'
+  : 'Static pages, no analytics tag, and no newsletter form. A Family AI Safety Kit order is paid through Stripe.';
 ---
 <Base title={`Privacy · ${site.name}`} description={description} graph={buildGraph({ crumbs })}>
   <Breadcrumbs items={crumbs} />
@@ -34,12 +37,33 @@ const description = 'Static pages, no analytics tag, and no newsletter form. A F
       Payments for the <a href="/safety-kit/">Family AI Safety Kit</a> are processed by Stripe. {site.name} receives the name, email, and shipping address needed to fulfill the order. We use those details to ship the kit and to handle a refund. Card numbers stay with Stripe. Stripe describes that handling in the <a href="https://stripe.com/privacy">Stripe privacy policy</a>.
     </p>
     <p>
-      Do not type a password, a code word, or a copy of an ID into a checkout note or an email. A note about new guides is separate from an order, and that signup is not turned on.
+      Do not type a password, a code word, or a copy of an ID into a checkout note or an email. A note about new guides is separate from an order{newsletterLive ? '.' : ', and that signup is not turned on.'}
     </p>
-    <h2 id="not-collected">What we do not collect here</h2>
-    <p>
-      The note at the end of a guide is a placeholder. It does not submit an address. We do not run an analytics script. If we later add analytics or a newsletter, this page will name the provider in the same change, before the feature ships.
-    </p>
+    {newsletterLive ? (
+      <>
+        <h2 id="newsletter">Newsletter</h2>
+        <p>
+          If you sign up for notes about new guides, your email address goes to Kit (kit.com), the service that stores our list and sends the emails. Kit sends you one confirmation email first. Nothing is sent until you confirm. Kit also records which form you used and whether you open or click an email. Kit describes its handling in the <a href="https://kit.com/privacy">Kit privacy policy</a>.
+        </p>
+        <p>
+          We use your address only to send these notes. We do not sell it or share it with advertisers. Every email has a one-click unsubscribe link, and you can ask us to delete your address by writing to <a href={`mailto:${site.email}`}>{site.email}</a>.
+        </p>
+        <p>
+          The signup box is a plain form. It does not load a Kit script or a cookie on our pages. Your address is sent to Kit only when you press the button.
+        </p>
+        <h2 id="not-collected">What we do not collect here</h2>
+        <p>
+          We do not run an analytics script. If we later add analytics, this page will name the provider in the same change, before the feature ships.
+        </p>
+      </>
+    ) : (
+      <>
+        <h2 id="not-collected">What we do not collect here</h2>
+        <p>
+          The note at the end of a guide is a placeholder. It does not submit an address. We do not run an analytics script. If we later add analytics or a newsletter, this page will name the provider in the same change, before the feature ships.
+        </p>
+      </>
+    )}
     <h2 id="search">Search Console</h2>
     <p>
       The owner may verify the site with Google Search Console. That uses a meta tag. It does not add a tracking script to the pages you read.

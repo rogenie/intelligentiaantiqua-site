@@ -1,0 +1,48 @@
+---
+import { kitFormAction, newsletterLive } from '../lib/newsletter';
+
+interface Props {
+  /** Where the reader signed up, so the list shows which page works. */
+  source?: string;
+}
+const { source = 'site' } = Astro.props;
+const id = `nl-email-${source.replace(/[^a-z0-9-]/gi, '-').slice(0, 40)}`;
+---
+{newsletterLive ? (
+  <aside class="newsletter newsletter-live" aria-labelledby={`${id}-title`}>
+    <p class="kicker">The calm inbox</p>
+    <h2 id={`${id}-title`}>One plain note when a new guide lands</h2>
+    <p>
+      New Super Intelligence (AI) guides, the scams going around this week, and one thing to do about them.
+      No hype. Unsubscribe with one click, any time.
+    </p>
+    <form class="newsletter-form" action={kitFormAction} method="post" target="_top">
+      <label for={id}>Email address</label>
+      <div class="newsletter-row">
+        <input
+          id={id}
+          type="email"
+          name="email_address"
+          autocomplete="email"
+          inputmode="email"
+          required
+          placeholder="you@example.com"
+        />
+        <button class="button button-primary" type="submit">Send me the notes</button>
+      </div>
+    </form>
+    <p class="newsletter-fine">
+      Your address goes to Kit, our email provider, and nowhere else. We never sell it.
+      Read the <a href="/privacy/#newsletter">privacy policy</a>.
+    </p>
+  </aside>
+) : (
+  <aside class="newsletter" aria-label="Guide notes, not available yet">
+    <p class="kicker">Coming later</p>
+    <h2>A note when a new guide lands</h2>
+    <p>
+      This box is a placeholder with manners. It does not collect your address, and nothing you type here is saved.
+      If that ever changes, the <a href="/privacy/">privacy policy</a> changes in the same breath, before a single field goes live.
+    </p>
+  </aside>
+)}

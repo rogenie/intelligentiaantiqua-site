@@ -34,7 +34,7 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => !page.includes('/404'),
+      filter: (page) => !page.includes('/404') && !page.includes('/subscribed/'),
       serialize(item) {
         const match = item.url.match(/\/articles\/([^/]+)\/?$/);
         if (match && lastmods.has(match[1])) {
