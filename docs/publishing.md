@@ -30,6 +30,7 @@ Copy [article-template.md](article-template.md) to `src/content/articles/<slug>.
 - Every `##` section has an inline link.
 - End with “not professional advice” and a link to `/disclaimer/`.
 - One call to action: the next page on the start-here path.
+- Persuasion and search: follow the Schwartz and search-engine sections of [brand-voice.md](brand-voice.md). Answer in the first 40 to 60 words, add 3+ FAQ entries, and link 3+ other IA guides.
 - `draft: true` still has to pass the gate. Use it only when the file is complete and you want it held back from the site.
 
 Do not put the unfinished template itself in `src/content/articles`.

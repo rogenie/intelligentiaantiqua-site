@@ -1,11 +1,11 @@
 # Article template
 
-Copy this skeleton to `src/content/articles/<slug>.mdx`. Delete this intro note. The skeleton fails the quality gate until every placeholder is gone. Read [brand-voice.md](brand-voice.md) before you write a sentence. File shape: [style-guide.md](style-guide.md).
+Copy this skeleton to `src/content/articles/<slug>.mdx`. Delete this intro note. The skeleton fails the quality gate until every placeholder is gone. Read [brand-voice.md](brand-voice.md) before you write a sentence, including its Schwartz persuasion and search-engine sections. File shape: [style-guide.md](style-guide.md).
 
 ```md
 ---
-title: "REPLACE_ME"
-description: "REPLACE_ME in 160 characters or fewer."
+title: "REPLACE_ME with the search phrase first, 80 characters or fewer"
+description: "REPLACE_ME: answer the headline question in 110 to 160 characters."
 slug: replace-me
 pillar: ai-basics
 tags:
@@ -35,14 +35,21 @@ sources:
     url: "https://example.com/replace-me-3"
     publisher: "REPLACE_ME"
     accessed: "YYYY-MM-DD"
+faq:
+  - question: "REPLACE_ME with a real People-also-ask question"
+    answer: "Only restate a fact already cited in the body."
+  - question: "REPLACE_ME"
+    answer: "REPLACE_ME"
+  - question: "REPLACE_ME"
+    answer: "REPLACE_ME"
 draft: true
 ---
 
-You are in a specific moment. Name it in one or two lines.
+You are in a specific moment. Name it in one or two lines, in the reader's own words and at her awareness level.
 
-Say why that moment is uncomfortable.
+Then answer the main search question directly. The answer sits inside the first 40 to 60 words. Link the first source here.
 
-This guide will show one thing. It will not tell you a chatbot is correct. Link the first source here.
+Say what this guide will show, and the mechanism that makes it work. Keep the whole introduction to 150 words or fewer.
 
 ## What is the problem, in the reader's words?
 
@@ -62,7 +69,7 @@ No countdown. No scarcity. If a scammer pressures people, describe that pressure
 
 ## What should the reader do?
 
-Answer in the first sentence. Then give the steps.
+Answer in the first sentence. Then give the steps, and say why each one works. Link at least three other IA guides somewhere in the body, such as <a href="/articles/what-is-ai/">what Super Intelligence (AI) is</a>, with anchor text that says where the link goes.
 
 Add at least two diagrams. Original SVG, with alt text, width, and height. The layout lazy-loads figures that use the Figure component.
 
@@ -91,13 +98,12 @@ Pillar values: `ai-basics`, `using-assistants`, `privacy-and-data`, `scams-and-d
 
 `readingLevel` is `beginner` or `intermediate`.
 
+Guides published on or after 2026-12-07 must have at least 3 `faq` entries, at least 3 links to other IA guides, a title of 80 characters or fewer, a description of at least 110 characters, and an introduction of 150 words or fewer. The quality gate checks these.
+
 Optional frontmatter:
 
 ```yaml
 reviewedBy: "A real person's name, only if that person actually reviewed the file"
-faq:
-  - question: "REPLACE_ME"
-    answer: "Only restate a fact already cited in the body."
 howTo:
   name: "REPLACE_ME"
   description: "REPLACE_ME"
@@ -108,4 +114,4 @@ howTo:
 
 Do not put a banned hype phrase in the file, even to say you are avoiding it. The gate matches the word itself. The list is in [quality-gate.md](quality-gate.md).
 
-There are no affiliate links today. The Family AI Safety Kit is disclosed on its own page. Do not add a checkout button to a guide. A calm mention uses the kit callout, says the guide is the free method, and says the cards are a convenience.
+There are no affiliate links today. The mailing-list block is placed by the layout, so do not add a form. Book links wait for the book slot described in [brand-voice.md](brand-voice.md). The Family AI Safety Kit is disclosed on its own page. Do not add a checkout button to a guide. A calm mention uses the kit callout, says the guide is the free method, and says the cards are a convenience.
