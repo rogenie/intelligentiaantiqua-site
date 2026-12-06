@@ -31,6 +31,14 @@ The script fails if an article:
 - Drops the publishing statement. `src/data/site.ts` must contain “must pass an automated quality gate before publishing.” The home page, About, and the editorial policy must render that statement. The footer and the About page must name 9nth Dimension. The pages must not claim a human reviews every merge.
 - Breaks the Family AI Safety Kit facts. While the pre-order link is set, the kit page states the $38.28 price, free US shipping, US addresses only, quantity 1–5, the 4-6 week ship window, a full refund before it ships, and the 9NTH DIMENSION card statement. Product JSON-LD uses PreOrder availability and includes no ratings. The privacy page names Stripe. The footer and the header link the kit, and the footer links refunds. Copy must not say the kit stops, prevents, or guarantees protection against a scam. A guide that sets `safetyKitCta: true` includes the calm callout before the advice note, and that callout links to `/safety-kit/` rather than Stripe. The voice-clone guide keeps that callout.
 
+Guides with a `publishDate` on or after 2026-12-07 must also meet the search rules in [brand-voice.md](brand-voice.md). The script fails one that:
+
+- Has a `title` longer than 80 characters.
+- Has a `description` shorter than 110 characters.
+- Has fewer than 3 `faq` entries.
+- Links to fewer than 3 other `/articles/<slug>/` guides in the body.
+- Has an introduction (the text before the first `##`) longer than 150 words.
+
 Drafts in `src/content/articles` are checked too. A draft is “ready but unpublished,” not a scratch file. Keep scraps outside that folder.
 
 Source titles are not scanned for banned words, because a source’s own title may use them. Do not paste those words into our sentences.

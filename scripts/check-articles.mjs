@@ -137,6 +137,39 @@ function figureAlts(body) {
 
 const genericAlt = /^(image|photo|picture|illustration|diagram|graphic|hero)$/i;
 
+// Search and answer-engine rules from docs/brand-voice.md. They apply to guides
+// published on or after this date, so older guides are not rewritten to pass.
+const SEO_RULES_FROM = '2026-12-07';
+
+function checkSearchRules(data, body, errors) {
+  if (typeof data.title === 'string' && [...data.title].length > 80) {
+    errors.push('title is longer than 80 characters; put the search phrase first and trim the rest');
+  }
+  if (typeof data.description === 'string' && [...data.description].length < 110) {
+    errors.push('description is shorter than 110 characters; answer the headline question in it');
+  }
+  const faqCount = Array.isArray(data.faq) ? data.faq.length : 0;
+  if (faqCount < 3) errors.push(`needs at least 3 faq entries (has ${faqCount})`);
+  const own = `/articles/${data.slug}/`;
+  const linked = new Set(
+    [...body.matchAll(/(?:\]\(|href=["'])(\/articles\/[a-z0-9-]+\/)/g)]
+      .map((match) => match[1])
+      .filter((href) => href !== own),
+  );
+  if (linked.size < 3) {
+    errors.push(`needs links to at least 3 other IA guides in the body (has ${linked.size})`);
+  }
+  const firstHeading = body.search(/^## /m);
+  const intro = (firstHeading === -1 ? body : body.slice(0, firstHeading))
+    .replace(/^import .*$/gm, '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\]\([^)]*\)/g, ']');
+  const introWords = intro.split(/\s+/).filter((word) => /[A-Za-z0-9]/.test(word)).length;
+  if (introWords > 150) {
+    errors.push(`introduction is ${introWords} words; keep it to 150 or fewer so the answer comes early`);
+  }
+}
+
 function validateArticle(fileName, raw, options = {}) {
   const errors = [];
   let parsed;
@@ -298,6 +331,8 @@ function validateArticle(fileName, raw, options = {}) {
       if (!item?.question || !item?.answer) errors.push(`FAQ ${index + 1} needs a question and answer`);
     });
   }
+
+  if (publish && publish >= SEO_RULES_FROM) checkSearchRules(data, body, errors);
 
   if (data.safetyKitCta != null && data.safetyKitCta !== true && data.safetyKitCta !== false) {
     errors.push('safetyKitCta must be true or false');
@@ -597,6 +632,8 @@ function checkBrandVoice() {
     'Feminine and freedom-loving',
     'Creator Rogenie',
     'safety',
+    'Persuasion, the Schwartz way',
+    'Search and answer engines',
   ]) {
     if (!voice.includes(bit)) errors.push(`docs/brand-voice.md is missing "${bit}"`);
   }
