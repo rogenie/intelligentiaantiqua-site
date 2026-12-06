@@ -11,7 +11,7 @@ export const site = {
   email: 'secure@intelligentiaantiqua.com',
   repo: 'https://github.com/rogenie/intelligentiaantiqua-site',
   author: 'Intelligentia Antiqua Research Desk',
-  policiesUpdated: '2026-11-20',
+  policiesUpdated: '2026-12-06',
   locale: 'en-US',
   defaultOg: '/og/default.png',
 } as const;

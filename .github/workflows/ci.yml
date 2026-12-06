@@ -29,6 +29,7 @@ jobs:
         run: npm run build
         env:
           PUBLIC_GOOGLE_SITE_VERIFICATION: ${{ vars.PUBLIC_GOOGLE_SITE_VERIFICATION }}
+          PUBLIC_KIT_FORM_ID: ${{ vars.PUBLIC_KIT_FORM_ID }}
       - name: Check built internal links
         run: npm run check:articles -- --dist
       - name: Check short URL redirects

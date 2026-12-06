@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { site } from '../data/site';
+import { buildGraph } from '../lib/schema';
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Check your inbox', href: '/subscribed/' },
+];
+---
+<Base
+  title={`Check your inbox · ${site.name}`}
+  description="One more step: open the confirmation email and tap the button to start getting plain-English Super Intelligence (AI) guides."
+  graph={buildGraph({ crumbs })}
+  noindex
+>
+  <Breadcrumbs items={crumbs} />
+  <header class="page-header">
+    <p class="kicker">Almost there</p>
+    <h1>Check your inbox</h1>
+    <p class="lede">We just sent you one email. Tap the button inside it to confirm, and you are in.</p>
+  </header>
+  <div class="prose">
+    <h2 id="cant-find-it">Can't find it?</h2>
+    <ul>
+      <li>Give it two minutes, then check Spam, Promotions or Updates.</li>
+      <li>Still nothing? Sign up again from any guide and check the spelling of your address.</li>
+    </ul>
+    <h2 id="while-you-wait">While you wait</h2>
+    <p>
+      Start with <a href="/articles/ai-scams-voice-clones-and-deepfakes/">how to spot voice clones and deepfakes</a>,
+      or read <a href="/start-here/">the start-here path</a>.
+    </p>
+  </div>
+</Base>
