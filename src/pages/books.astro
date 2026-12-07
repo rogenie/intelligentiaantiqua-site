@@ -59,7 +59,7 @@ for (const book of books) {
           <ul>{book.inside.map((line) => <li>{line}</li>)}</ul>
           <p class="book-buy">
             {book.formats.map((f) => (
-              <a class="button button-primary" href={amazonUrl(f.asin)} rel="noopener noreferrer">{f.label} on Amazon, ${f.price.toFixed(2)}</a>
+              <a class="button button-primary" href={amazonUrl(f.asin)} rel="sponsored noopener noreferrer">{f.label} on Amazon, ${f.price.toFixed(2)}</a>
             ))}
           </p>
         </div>

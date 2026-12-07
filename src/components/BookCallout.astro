@@ -13,7 +13,7 @@ const first = book.formats[0];
     <p class="kicker">Want it on paper?</p>
     <p><strong>{book.title}</strong> by Creator Rogenie. {book.pitch}</p>
     <p>
-      <a href={amazonUrl(first.asin)} rel="noopener noreferrer">{first.label} on Amazon, ${first.price.toFixed(2)}</a>
+      <a href={amazonUrl(first.asin)} rel="sponsored noopener noreferrer">{first.label} on Amazon, ${first.price.toFixed(2)}</a>
       {' · '}
       <a href={`/books/#${book.id}`}>About the books</a>
     </p>

@@ -1,9 +1,10 @@
 /**
  * Books by Creator Rogenie, published through Amazon KDP.
- * Links are plain Amazon product links (no Associates tag).
- * Add an Associates tag only after the owner joins Amazon Associates,
- * and update the disclosure when you do.
+ * Links carry the IA Amazon Associates tracking ID, and every place that
+ * shows a link also shows booksDisclosure (Amazon's required statement).
  */
+export const associatesTag = 'intelligentiaantiqua82-20';
+
 export type BookFormat = {
   label: 'Paperback' | 'Hardcover';
   price: number;
@@ -21,10 +22,10 @@ export type Book = {
   formats: BookFormat[];
 };
 
-export const amazonUrl = (asin: string) => `https://www.amazon.com/dp/${asin}`;
+export const amazonUrl = (asin: string) => `https://www.amazon.com/dp/${asin}?tag=${associatesTag}`;
 
 export const booksDisclosure =
-  'Creator Rogenie wrote these books, and Intelligentia Antiqua earns royalties when one sells, so we have a financial interest. The links are plain Amazon links, not affiliate links. Every guide on this site stays free and never requires buying anything.';
+  'Creator Rogenie wrote these books, and Intelligentia Antiqua earns royalties when one sells, so we have a financial interest. As an Amazon Associate I earn from qualifying purchases. Every guide on this site stays free and never requires buying anything.';
 
 export const books: Book[] = [
   {
