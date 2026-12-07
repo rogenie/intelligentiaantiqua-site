@@ -127,6 +127,28 @@ Sources:
 - Microsoft Copilot for individuals: your activity history (Microsoft): https://support.microsoft.com/en-us/privacy/microsoft-copilot/activity-history
 - Microsoft Copilot for individuals: your privacy controls and choices (Microsoft): https://support.microsoft.com/en-us/privacy/microsoft-copilot/privacy-controls
 
+## Will Super Intelligence (AI) take my job? What the 2026 evidence says
+
+https://intelligentiaantiqua.com/articles/will-ai-take-my-job/
+
+Not on today’s evidence for most workers. The 2026 data show few SI (AI) layoffs but fewer first jobs. Here is who is affected and what to do this year.
+
+Key takeaways:
+
+- The 2026 International AI Safety Report says early evidence shows no effect on overall employment, with some signs of declining demand for early-career workers in some AI-exposed occupations.
+- An OECD brief published November 30, 2026, drawing on surveys in 14 countries, says the results do not point to widespread AI-driven job displacement today.
+- Stanford researchers reported in August 2026 that employment for workers aged 22 to 25 in highly AI-exposed occupations sits about 19% below where it would be had it kept pace with less-exposed jobs. They call this a descriptive pattern, not proof of cause.
+- Your best move is task by task: let the tool help with the work you still own, keep checking what it writes, and never pay anyone for a job.
+
+Sources:
+
+- International AI Safety Report 2026 (International AI Safety Report): https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf
+- The employment impact of AI (OECD): https://www.oecd.org/en/publications/the-employment-impact-of-ai_2d7de510-en.html
+- No Widespread Displacement, but the AI Employment Gap for Young Workers Has Widened to 19% (Stanford Digital Economy Lab): https://digitaleconomy.stanford.edu/news/canariesaug26/
+- AI and Labor Markets: What We Know and Don't Know (Stanford Digital Economy Lab): https://digitaleconomy.stanford.edu/news/ai-and-labor-markets-what-we-know-and-dont-know/
+- The Future of Jobs Report 2025: Skills outlook (World Economic Forum): https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/
+- Job Scams (Federal Trade Commission): https://consumer.ftc.gov/articles/job-scams
+
 ## How to ask a Super Intelligence (AI) assistant a clear question
 
 https://intelligentiaantiqua.com/articles/how-to-ask-a-clear-question/

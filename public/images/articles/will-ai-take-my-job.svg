@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="64" y="100" width="300" height="180" fill="#f8ebe4" stroke="#8a341f" stroke-width="2"/>
+  <text x="88" y="160" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="26">The headline</text>
+  <text x="88" y="214" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">Jobs are gone</text>
+  <rect x="420" y="100" width="300" height="180" fill="#e7efe9" stroke="#1d4a38" stroke-width="2"/>
+  <text x="444" y="160" fill="#1d4a38" font-family="Palatino, Georgia, serif" font-size="26">The evidence</text>
+  <text x="444" y="208" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">Few layoffs so far.</text>
+  <text x="444" y="242" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">Fewer first jobs.</text>
+  <text x="48" y="340" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">Read the report, not the headline.</text>
+  <text x="48" y="388" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">Then grow the part of your work a machine does not do.</text>
+</svg>
