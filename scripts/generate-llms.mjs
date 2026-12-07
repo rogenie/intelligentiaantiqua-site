@@ -32,6 +32,7 @@ const pages = [
     '/safety-kit/',
     'Four write-in code-word cards, a call-back magnet, six webcam covers, and a setup card. Pre-order, $38.28, free US shipping. The voice-clone guide is the free method. The cards are a convenience.',
   ],
+  ['Books', '/books/', 'Large-print books by Creator Rogenie: Our Family Safety Book (paperback $17.99, hardcover $26.99) and The Large-Print Password & Account Logbook (paperback $9.99), sold on Amazon.'],
   ['Refunds', '/refunds/', 'A Family AI Safety Kit pre-order can be refunded in full anytime before it ships.'],
 ];
 

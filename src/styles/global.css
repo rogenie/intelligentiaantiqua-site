@@ -802,3 +802,26 @@ th { font-family: var(--sans); font-size: 0.78rem; letter-spacing: 0.08em; text-
   body { background: white; color: black; }
   a { color: black; }
 }
+
+.book-callout {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  margin: 1.6rem 0;
+  padding: 1rem 1.05rem;
+  border: 1px solid var(--line);
+  background: var(--surface);
+}
+.book-callout img { flex: 0 0 auto; width: 96px; height: auto; }
+.book-callout p { margin: 0.4rem 0; }
+.book-callout .kicker { margin-top: 0; }
+.book-disclosure { color: var(--muted); font-size: 0.92rem; }
+
+.book-card { display: grid; gap: 1.2rem; margin: 2rem 0; }
+.book-card img { width: 100%; max-width: 240px; height: auto; border: 1px solid var(--line); }
+.book-card h2 { margin-top: 0; }
+.book-subtitle { color: var(--muted); }
+.book-buy { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+@media (min-width: 720px) {
+  .book-card { grid-template-columns: 240px 1fr; }
+}
