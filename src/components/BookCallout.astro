@@ -1,0 +1,22 @@
+---
+import { amazonUrl, bookForPillar, booksDisclosure } from '../data/books';
+
+interface Props {
+  pillar: string;
+}
+const book = bookForPillar(Astro.props.pillar);
+const first = book.formats[0];
+---
+<aside class="book-callout" aria-label={`Book: ${book.title}`}>
+  <img src={book.cover} alt={book.coverAlt} width="120" height="155" loading="lazy" decoding="async" />
+  <div>
+    <p class="kicker">Want it on paper?</p>
+    <p><strong>{book.title}</strong> by Creator Rogenie. {book.pitch}</p>
+    <p>
+      <a href={amazonUrl(first.asin)} rel="noopener noreferrer">{first.label} on Amazon, ${first.price.toFixed(2)}</a>
+      {' · '}
+      <a href={`/books/#${book.id}`}>About the books</a>
+    </p>
+    <p class="book-disclosure">{booksDisclosure}</p>
+  </div>
+</aside>

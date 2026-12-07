@@ -3,6 +3,7 @@ import type { CollectionEntry } from 'astro:content';
 import Base from './Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Newsletter from '../components/Newsletter.astro';
+import BookCallout from '../components/BookCallout.astro';
 import ShareBar from '../components/ShareBar.astro';
 import { pillarById } from '../data/pillars';
 import { site } from '../data/site';
@@ -162,6 +163,7 @@ const graph = buildGraph({
             </>
           )}
         </section>
+        <BookCallout pillar={data.pillar} />
         <Newsletter source="article" />
         <ShareBar title={data.title} slug={data.slug} />
       </div>

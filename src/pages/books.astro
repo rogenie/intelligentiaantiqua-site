@@ -1,0 +1,73 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import { buildGraph } from '../lib/schema';
+import { absoluteUrl } from '../lib/format';
+import { site } from '../data/site';
+import { amazonUrl, books, booksDisclosure } from '../data/books';
+
+const crumbs = [
+  { label: 'Home', href: '/' },
+  { label: 'Books', href: '/books/' },
+];
+const headline = 'Books for the family table';
+const description =
+  'Large-print books by Creator Rogenie: Our Family Safety Book and The Large-Print Password & Account Logbook. Paperback and hardcover on Amazon.';
+const graph = buildGraph({ crumbs, page: { name: headline, description, path: '/books/' } });
+for (const book of books) {
+  graph.push({
+    '@type': 'Book',
+    '@id': absoluteUrl(`/books/#${book.id}`),
+    name: book.title,
+    alternativeHeadline: book.subtitle,
+    description: book.pitch,
+    image: absoluteUrl(book.cover),
+    inLanguage: 'en-US',
+    author: { '@type': 'Person', name: site.founder },
+    publisher: { '@type': 'Organization', name: site.name },
+    workExample: book.formats.map((f) => ({
+      '@type': 'Book',
+      bookFormat: f.label === 'Hardcover' ? 'https://schema.org/Hardcover' : 'https://schema.org/Paperback',
+      offers: {
+        '@type': 'Offer',
+        price: f.price.toFixed(2),
+        priceCurrency: 'USD',
+        url: amazonUrl(f.asin),
+      },
+    })),
+  });
+}
+---
+<Base title={`${headline} · ${site.name}`} description={description} image={books[0].cover} imageAlt={books[0].coverAlt} imageWidth={600} imageHeight={776} graph={graph}>
+  <Breadcrumbs items={crumbs} />
+  <header class="page-header">
+    <p class="kicker">Books</p>
+    <h1>{headline}</h1>
+    <p class="lede">
+      The guides on this site are free. These books put the same calm steps on paper, in large print, with room to write, so the plan lives where the family can find it.
+    </p>
+  </header>
+  <div class="prose">
+    <div class="product-disclosure" role="note"><p>{booksDisclosure}</p></div>
+    {books.map((book) => (
+      <section class="book-card" id={book.id}>
+        <img src={book.cover} alt={book.coverAlt} width="240" height="310" loading="lazy" decoding="async" />
+        <div>
+          <h2>{book.title}</h2>
+          <p class="book-subtitle">{book.subtitle}</p>
+          <p>{book.pitch}</p>
+          <ul>{book.inside.map((line) => <li>{line}</li>)}</ul>
+          <p class="book-buy">
+            {book.formats.map((f) => (
+              <a class="button button-primary" href={amazonUrl(f.asin)} rel="noopener noreferrer">{f.label} on Amazon, ${f.price.toFixed(2)}</a>
+            ))}
+          </p>
+        </div>
+      </section>
+    ))}
+    <h2>Prefer the free version?</h2>
+    <p>
+      Start with <a href="/articles/ai-scams-voice-clones-and-deepfakes/">the voice-clone guide</a> and <a href="/articles/what-not-to-tell-ai-chatbots/">what never to tell a chatbot</a>. Prices are set by Amazon at checkout and can change. This is education, not professional advice.
+    </p>
+  </div>
+</Base>
