@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="80" y="130" width="230" height="190" fill="#f8ebe4" stroke="#6b3a24" stroke-width="2"/>
+  <rect x="80" y="110" width="230" height="30" fill="#e2c39a" stroke="#6b3a24" stroke-width="2"/>
+  <rect x="185" y="110" width="20" height="210" fill="#6b3a24"/>
+  <circle cx="130" cy="230" r="22" fill="none" stroke="#241e18" stroke-width="2"/>
+  <line x1="118" y1="222" x2="142" y2="222" stroke="#241e18"/>
+  <line x1="116" y1="230" x2="144" y2="230" stroke="#241e18"/>
+  <line x1="118" y1="238" x2="142" y2="238" stroke="#241e18"/>
+  <circle cx="260" cy="230" r="16" fill="#241e18"/>
+  <circle cx="260" cy="230" r="6" fill="#f4efe6"/>
+  <text x="380" y="150" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="26">Before you wrap it:</text>
+  <text x="380" y="200" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">☐ Does it listen?</text>
+  <text x="380" y="240" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">☐ Does the chatbot turn off?</text>
+  <text x="380" y="280" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">☐ Where do recordings go?</text>
+  <text x="48" y="388" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">A soft toy can still have a microphone. Read the box twice.</text>
+</svg>

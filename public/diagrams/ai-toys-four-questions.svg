@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">Before you wrap it</text>
+  <rect x="16" y="52" width="488" height="164" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="36" y="86" fill="#1c1612" font-family="Georgia, serif" font-size="16">☐  Does it listen or watch? Will I know when?</text>
+  <text x="36" y="120" fill="#1c1612" font-family="Georgia, serif" font-size="16">☐  Can I turn the chatbot off?</text>
+  <text x="36" y="154" fill="#1c1612" font-family="Georgia, serif" font-size="16">☐  Where do the recordings go, and to whom?</text>
+  <text x="36" y="188" fill="#1c1612" font-family="Georgia, serif" font-size="16">☐  Can I see and delete my child’s data?</text>
+  <text x="16" y="256" fill="#8a341f" font-family="Georgia, serif" font-size="15">Any blank answer: the toy stays on the shelf.</text>
+</svg>
