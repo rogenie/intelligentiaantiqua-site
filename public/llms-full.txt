@@ -214,6 +214,27 @@ Sources:
 - Searching the web with ChatGPT (OpenAI Help Center): https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt
 - WHO releases AI ethics and governance guidance for large multi-modal models (World Health Organization): https://www.who.int/news/item/18-01-2024-who-releases-ai-ethics-and-governance-guidance-for-large-multi-modal-models
 
+## Are AI toys safe for kids? A Super Intelligence (AI) gift checklist
+
+https://intelligentiaantiqua.com/articles/ai-toys-for-kids/
+
+Some are safer than others. 2026 tests found chatbot toys that broke their own guardrails or took photos. Ask four questions before you wrap one.
+
+Key takeaways:
+
+- Not all of them. In its Trouble in Toyland 2026 report, U.S. PIRG Education Fund tested seven AI toys and found guardrails that broke down in some, plus a camera that took photos when testers did not expect it.
+- A chatbot toy is a microphone, an internet connection, and an SI (AI) model inside something soft. The FBI has warned that connected toys can collect voice recordings and personal details.
+- Before you buy, ask four questions the FTC and FBI point to: does it listen or watch, can you turn the chatbot off, where do the recordings go, and can you delete them.
+- A toy you cannot answer those questions about is a toy to leave on the shelf.
+
+Sources:
+
+- Trouble in Toyland 2026 (U.S. PIRG Education Fund): https://pirg.org/colorado/resources/trouble-in-toyland-2026/
+- Toy Story 2: AI Edition (PIRG): https://pirg.org/articles/toy-story-2-ai-edition/
+- What to ask before buying internet-connected toys (Federal Trade Commission): https://consumer.ftc.gov/consumer-alerts/2019/12/what-ask-buying-internet-connected-toys
+- Consumer Notice: Internet-Connected Toys Could Present Privacy and Contact Concerns for Children (FBI Internet Crime Complaint Center (IC3)): https://www.ic3.gov/PSA/2017/PSA170717
+- FTC Launches Inquiry into AI Chatbots Acting as Companions (Federal Trade Commission): https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions
+
 ## What does alignment mean for Super Intelligence (AI)?
 
 https://intelligentiaantiqua.com/articles/what-alignment-means/

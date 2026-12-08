@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">Inside a chatbot toy</text>
+  <rect x="16" y="56" width="150" height="150" fill="#f4efe6" stroke="#241e18"/>
+  <text x="32" y="92" fill="#241e18" font-family="Georgia, serif" font-size="16">1. Microphone</text>
+  <text x="32" y="122" fill="#4a433c" font-family="Georgia, serif" font-size="14">Hears your child</text>
+  <text x="32" y="144" fill="#4a433c" font-family="Georgia, serif" font-size="14">and the room</text>
+  <text x="176" y="138" fill="#6b3a24" font-family="Georgia, serif" font-size="22">→</text>
+  <rect x="200" y="56" width="140" height="150" fill="#f4efe6" stroke="#241e18"/>
+  <text x="214" y="92" fill="#241e18" font-family="Georgia, serif" font-size="16">2. Internet</text>
+  <text x="214" y="122" fill="#4a433c" font-family="Georgia, serif" font-size="14">Sends the words</text>
+  <text x="214" y="144" fill="#4a433c" font-family="Georgia, serif" font-size="14">to a company</text>
+  <text x="350" y="138" fill="#6b3a24" font-family="Georgia, serif" font-size="22">→</text>
+  <rect x="374" y="56" width="130" height="150" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="386" y="92" fill="#8a341f" font-family="Georgia, serif" font-size="16">3. Chatbot</text>
+  <text x="386" y="122" fill="#1c1612" font-family="Georgia, serif" font-size="14">Writes a likely</text>
+  <text x="386" y="144" fill="#1c1612" font-family="Georgia, serif" font-size="14">reply. Does not</text>
+  <text x="386" y="166" fill="#1c1612" font-family="Georgia, serif" font-size="14">check it.</text>
+  <text x="16" y="248" fill="#4a433c" font-family="Georgia, serif" font-size="15">Guardrails sit on top. In 2026 tests, some held and some broke.</text>
+</svg>
