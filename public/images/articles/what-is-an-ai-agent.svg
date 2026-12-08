@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <path d="M70 100 h280 a16 16 0 0 1 16 16 v110 a16 16 0 0 1 -16 16 h-200 l-40 34 v-34 h-40 a16 16 0 0 1 -16 -16 v-110 a16 16 0 0 1 16 -16z" fill="#e7efe9" stroke="#1d4a38" stroke-width="2"/>
+  <text x="96" y="160" fill="#1d4a38" font-family="Palatino, Georgia, serif" font-size="26">A chatbot</text>
+  <text x="96" y="204" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">tells you.</text>
+  <rect x="430" y="100" width="300" height="142" rx="16" fill="#f8ebe4" stroke="#8a341f" stroke-width="2"/>
+  <path d="M650 180 l0 52 l14 -14 l12 26 l10 -5 l-12 -26 l20 0 z" fill="#241e18"/>
+  <text x="456" y="160" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="26">An agent</text>
+  <text x="456" y="204" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">does it for you.</text>
+  <text x="48" y="340" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">Let it run the errand.</text>
+  <text x="48" y="388" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">Keep the click that spends your money.</text>
+</svg>
