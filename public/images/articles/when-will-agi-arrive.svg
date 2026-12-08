@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <text x="64" y="100" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">When will AGI arrive?</text>
+  <line x1="64" y1="200" x2="736" y2="200" stroke="#241e18" stroke-width="2"/>
+  <rect x="90" y="176" width="420" height="48" fill="#e2c39a" opacity="0.7"/>
+  <text x="70" y="256" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="20">2027</text>
+  <text x="470" y="256" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="20">2047</text>
+  <text x="680" y="256" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="20">2116</text>
+  <text x="48" y="340" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">The experts give a range, not a day.</text>
+  <text x="48" y="388" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">Anyone selling you one date is selling something.</text>
+</svg>

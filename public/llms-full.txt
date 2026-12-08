@@ -169,6 +169,27 @@ Sources:
 - The Future of Jobs Report 2025: Skills outlook (World Economic Forum): https://www.weforum.org/publications/the-future-of-jobs-report-2025/in-full/3-skills-outlook/
 - Job Scams (Federal Trade Commission): https://consumer.ftc.gov/articles/job-scams
 
+## When will AGI arrive? What Super Intelligence (AI) experts forecast
+
+https://intelligentiaantiqua.com/articles/when-will-agi-arrive/
+
+Nobody knows. A survey of 2,778 SI (AI) researchers gave a 50% chance of machines beating humans at every task by 2047. Here is how to read that number.
+
+Key takeaways:
+
+- Nobody knows when AGI will arrive. The International AI Safety Report 2026 says there is little expert consensus on which path progress will take.
+- In the largest survey of its kind, 2,778 published AI researchers gave a 10% chance that unaided machines outperform humans at every possible task by 2027, and a 50% chance by 2047.
+- That 2047 estimate moved 13 years earlier in a single year, which tells you how unsettled the forecasts are.
+- Research superintelligence, a hypothetical system beyond human ability, is not the same thing as the Super Intelligence (SI) named in Executive Order 14434, which means today’s AI.
+
+Sources:
+
+- Thousands of AI Authors on the Future of AI (arXiv (Grace et al., Journal of Artificial Intelligence Research)): https://arxiv.org/abs/2401.02843
+- International AI Safety Report 2026 (International AI Safety Report): https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf
+- Position: Levels of AGI for Operationalizing Progress on the Path to AGI (arXiv (Morris et al., Google DeepMind)): https://arxiv.org/abs/2311.02462
+- Prominent scientists, faith leaders, policymakers and artists call for a prohibition on superintelligence (Future of Life Institute): https://futureoflife.org/press-release/prominent-scientists-faith-leaders-policymakers-and-artists-call-for-a-prohibition-on-superintelligence/
+- Inaugurating the Era of Super Intelligence (Federal Register): https://www.federalregister.gov/documents/2026/10/02/2026-20321/inaugurating-the-era-of-super-intelligence
+
 ## How to ask a Super Intelligence (AI) assistant a clear question
 
 https://intelligentiaantiqua.com/articles/how-to-ask-a-clear-question/

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280">
+  <rect width="520" height="280" fill="#fbf7f0"/>
+  <text x="16" y="30" fill="#1c1612" font-family="Georgia, serif" font-size="16">Four scenarios for 2030 (OECD, in the safety report)</text>
+  <line x1="40" y1="220" x2="380" y2="220" stroke="#241e18"/>
+  <line x1="40" y1="220" x2="40" y2="50" stroke="#241e18"/>
+  <text x="30" y="242" fill="#4a433c" font-family="Georgia, serif" font-size="13">Today</text>
+  <text x="360" y="242" fill="#4a433c" font-family="Georgia, serif" font-size="13">2030</text>
+  <path d="M40 190 C 160 170, 260 110, 380 50" fill="none" stroke="#8a341f" stroke-width="2"/>
+  <path d="M40 190 C 160 175, 260 140, 380 110" fill="none" stroke="#6b3a24" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M40 190 C 160 180, 260 165, 380 150" fill="none" stroke="#6b3a24" stroke-width="2" stroke-dasharray="6 4"/>
+  <path d="M40 190 C 160 188, 260 186, 380 184" fill="none" stroke="#1d4a38" stroke-width="2"/>
+  <text x="390" y="56" fill="#8a341f" font-family="Georgia, serif" font-size="14">Acceleration</text>
+  <text x="390" y="134" fill="#6b3a24" font-family="Georgia, serif" font-size="14">Two paths</text>
+  <text x="390" y="152" fill="#6b3a24" font-family="Georgia, serif" font-size="14">in between</text>
+  <text x="390" y="190" fill="#1d4a38" font-family="Georgia, serif" font-size="14">Stagnation</text>
+  <text x="16" y="270" fill="#4a433c" font-family="Georgia, serif" font-size="14">“Little expert consensus on which trajectory is most likely.”</text>
+</svg>
