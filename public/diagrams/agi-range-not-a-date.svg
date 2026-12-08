@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280">
+  <rect width="520" height="280" fill="#fbf7f0"/>
+  <text x="16" y="32" fill="#1c1612" font-family="Georgia, serif" font-size="16">2,778 AI researchers, combined forecast</text>
+  <line x1="30" y1="130" x2="500" y2="130" stroke="#241e18" stroke-width="2"/>
+  <rect x="40" y="112" width="140" height="36" fill="#e2c39a" opacity="0.6"/>
+  <line x1="40" y1="104" x2="40" y2="156" stroke="#1d4a38" stroke-width="2"/>
+  <text x="26" y="178" fill="#1d4a38" font-family="Georgia, serif" font-size="14">2027</text>
+  <text x="26" y="196" fill="#4a433c" font-family="Georgia, serif" font-size="13">10%</text>
+  <line x1="180" y1="104" x2="180" y2="156" stroke="#1d4a38" stroke-width="2"/>
+  <text x="166" y="178" fill="#1d4a38" font-family="Georgia, serif" font-size="14">2047</text>
+  <text x="166" y="196" fill="#4a433c" font-family="Georgia, serif" font-size="13">50%</text>
+  <text x="44" y="98" fill="#1c1612" font-family="Georgia, serif" font-size="13">Machines beat humans at every task</text>
+  <line x1="480" y1="104" x2="480" y2="156" stroke="#8a341f" stroke-width="2"/>
+  <text x="458" y="178" fill="#8a341f" font-family="Georgia, serif" font-size="14">2116</text>
+  <text x="458" y="196" fill="#4a433c" font-family="Georgia, serif" font-size="13">50%</text>
+  <text x="330" y="98" fill="#8a341f" font-family="Georgia, serif" font-size="13">Every job automated</text>
+  <text x="16" y="250" fill="#4a433c" font-family="Georgia, serif" font-size="15">Same survey, two questions, nearly seventy years apart.</text>
+</svg>
