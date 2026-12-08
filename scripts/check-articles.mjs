@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { isLive } from '../src/lib/published.mjs';
 import GithubSlugger from 'github-slugger';
 
 const root = process.cwd();
@@ -225,7 +226,7 @@ function validateArticle(fileName, raw, options = {}) {
   if (!publish || !isRealDate(publish)) errors.push('publishDate must be a real YYYY-MM-DD date');
   if (!updated || !isRealDate(updated)) errors.push('updatedDate is missing or invalid');
   if (publish && updated && updated < publish) errors.push('updatedDate is earlier than publishDate');
-  if (updated && updated > todayIso()) errors.push('updatedDate is in the future');
+  if (updated && updated > todayIso() && updated !== publish) errors.push('updatedDate is in the future');
 
   if (!Array.isArray(data.sources)) {
     errors.push('sources must be a list');
@@ -867,7 +868,7 @@ function checkSafetyKitDist() {
 
   for (const file of fs.readdirSync(articlesDir).filter((name) => /\.mdx?$/.test(name))) {
     const parsed = matter(fs.readFileSync(path.join(articlesDir, file), 'utf8'));
-    if (parsed.data.safetyKitCta !== true || parsed.data.draft) continue;
+    if (parsed.data.safetyKitCta !== true || !isLive(parsed.data)) continue;
     const htmlPath = path.join(dist, 'articles', parsed.data.slug, 'index.html');
     if (!fs.existsSync(htmlPath)) {
       errors.push(`${file} safetyKitCta page was not built`);

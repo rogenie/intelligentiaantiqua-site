@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { isLive } from '../src/lib/published.mjs';
 
 export const site = 'https://intelligentiaantiqua.com';
 
@@ -11,7 +12,7 @@ export function publishedArticles(root = process.cwd()) {
   for (const name of fs.readdirSync(dir)) {
     if (!/\.mdx?$/.test(name)) continue;
     const parsed = matter(fs.readFileSync(path.join(dir, name), 'utf8'));
-    if (parsed.data.draft) continue;
+    if (!isLive(parsed.data)) continue;
     if (typeof parsed.data.slug !== 'string' || !parsed.data.slug) continue;
     articles.push({ slug: parsed.data.slug, file: name });
   }

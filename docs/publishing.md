@@ -35,6 +35,15 @@ Copy [article-template.md](article-template.md) to `src/content/articles/<slug>.
 
 Do not put the unfinished template itself in `src/content/articles`.
 
+## The queue: writing ahead
+
+A guide can be merged before its day. Give it a future `publishDate` (and the same `updatedDate`). Until that date arrives in US Pacific time, the guide stays off every page, the sitemap, RSS, `llms.txt`, and the short URLs. The deploy workflow rebuilds on Monday, Wednesday, and Friday mornings (about 4:10 and 5:40 AM Pacific), so the guide goes live on its own date with no new commit. The rule lives in `src/lib/published.mjs`. Run `SHOW_QUEUED=1 npm run build` to preview queued guides locally.
+
+- Publish days stay Monday, Wednesday, and Friday. One guide per day.
+- A live guide must not link to a queued guide. The built-link check fails if one does. A queued guide may link to an earlier queued guide.
+- To see what is queued, compare each `publishDate` in `src/content/articles/` with today. Queued topics count as taken: never repeat one.
+- Keep about three guides queued. The scheduled morning run first checks that today’s queued guide is live, then tops the queue up by one.
+
 ## 3. Open a pull request
 
 Push the branch and open a PR into `main`. Describe which sources you relied on and what a beginner can do after reading.
