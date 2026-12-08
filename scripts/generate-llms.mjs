@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import matter from 'gray-matter';
+import { isLive } from '../src/lib/published.mjs';
 
 const root = process.cwd();
 const site = 'https://intelligentiaantiqua.com';
@@ -9,7 +10,7 @@ const articles = fs
   .readdirSync(dir)
   .filter((name) => /\.mdx?$/.test(name))
   .map((name) => matter(fs.readFileSync(path.join(dir, name), 'utf8')).data)
-  .filter((data) => !data.draft)
+  .filter((data) => isLive(data))
   .sort((a, b) => String(a.publishDate).localeCompare(String(b.publishDate)));
 
 const publishing =

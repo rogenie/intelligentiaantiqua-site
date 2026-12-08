@@ -1,4 +1,5 @@
 ---
+import { isLive } from '../lib/published.mjs';
 import { getCollection } from 'astro:content';
 import Base from './Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
@@ -14,7 +15,7 @@ interface Props {
 const { pillarId } = Astro.props;
 const pillar = pillarById(pillarId);
 const articles = (await getCollection('articles'))
-  .filter((entry) => !entry.data.draft && entry.data.pillar === pillarId)
+  .filter((entry) => isLive(entry.data) && entry.data.pillar === pillarId)
   .sort((a, b) => b.data.updatedDate.valueOf() - a.data.updatedDate.valueOf());
 const crumbs = [
   { label: 'Home', href: '/' },

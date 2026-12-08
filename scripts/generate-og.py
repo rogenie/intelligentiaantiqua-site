@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate flat branded Open Graph PNGs and icon PNGs. Pillow is installed in CI."""
 
+import os
 import re
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
@@ -97,6 +98,13 @@ PILLARS = {
 }
 
 
+def pacific_today():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+
+    return datetime.now(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
+
+
 def articles():
     folder = ROOT / "src/content/articles"
     found = []
@@ -104,6 +112,9 @@ def articles():
         text = path.read_text(encoding="utf-8")
         if re.search(r"(?m)^draft:\s*true\s*$", text):
             continue
+        published = re.search(r"(?m)^publishDate:\s*\"?(\d{4}-\d{2}-\d{2})", text)
+        if published and published.group(1) > pacific_today() and os.environ.get("SHOW_QUEUED") != "1":
+            continue  # queued guide: no image until its publish date (see src/lib/published.mjs)
         title = re.search(r'(?m)^title:\s*"(.*)"\s*$', text)
         slug = re.search(r"(?m)^slug:\s*([A-Za-z0-9-]+)\s*$", text)
         pillar = re.search(r"(?m)^pillar:\s*([A-Za-z0-9-]+)\s*$", text)

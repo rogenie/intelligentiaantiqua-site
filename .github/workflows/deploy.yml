@@ -4,6 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  # Publish mornings: rebuild so a queued guide dated today goes live on its own.
+  # 12:10 and 13:40 UTC = 4:10 and 5:40 AM Pacific in winter (5:10 and 6:40 AM in summer).
+  # Two runs, because GitHub can delay or skip a scheduled run.
+  schedule:
+    - cron: '10 12 * * 1,3,5'
+    - cron: '40 13 * * 1,3,5'
 
 permissions:
   contents: read

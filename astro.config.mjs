@@ -4,6 +4,7 @@ import { defineConfig } from 'astro/config';
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import matter from 'gray-matter';
+import { isLive } from './src/lib/published.mjs';
 
 function articleLastmods() {
   const dir = path.join(process.cwd(), 'src/content/articles');
@@ -12,7 +13,7 @@ function articleLastmods() {
   for (const file of fs.readdirSync(dir)) {
     if (!/\.mdx?$/.test(file)) continue;
     const parsed = matter(fs.readFileSync(path.join(dir, file), 'utf8'));
-    if (parsed.data.draft) continue;
+    if (!isLive(parsed.data)) continue;
     const updated = parsed.data.updatedDate;
     const iso =
       updated instanceof Date ? updated.toISOString().slice(0, 10) : String(updated).slice(0, 10);
