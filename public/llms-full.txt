@@ -33,6 +33,26 @@ Sources:
 - Internet Crime Complaint Center (Federal Bureau of Investigation): https://www.ic3.gov/
 - ReportFraud (Federal Trade Commission): https://reportfraud.ftc.gov/
 
+## What is an AI agent? Super Intelligence (AI) that clicks for you
+
+https://intelligentiaantiqua.com/articles/what-is-an-ai-agent/
+
+An AI agent is an SI (AI) system that takes actions toward a goal, like browsing and filling in forms. Here is how it works and where to keep your hand on it.
+
+Key takeaways:
+
+- An AI agent is an SI (AI) system that pursues a goal you give it and takes actions to reach it, using tools such as a web browser, a computer interface, and memory, according to the International AI Safety Report 2026.
+- A chatbot tells you what to do. An agent clicks, types, and fills in forms for you, which is why the same report says agents pose heightened risks: they act autonomously, making it harder for humans to intervene.
+- Agents can be steered by instructions hidden in the pages they read. NIST says at least one attack worked against every frontier model tested in a 2026 red-teaming competition.
+- Use agents for small, checkable jobs. Keep payments, passwords, and anything you cannot undo for your own hand.
+
+Sources:
+
+- International AI Safety Report 2026 (International AI Safety Report): https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf
+- Introducing ChatGPT agent: bridging research and action (OpenAI): https://openai.com/index/introducing-chatgpt-agent/
+- Insights into AI Agent Security from a Large-Scale Red-Teaming Competition (NIST Center for AI Standards and Innovation): https://www.nist.gov/blogs/caisi-research-blog/insights-ai-agent-security-large-scale-red-teaming-competition
+- Prompt injection is not SQL injection (it may be worse) (UK National Cyber Security Centre): https://www.ncsc.gov.uk/blog-post/prompt-injection-is-not-sql-injection
+
 ## Super Intelligence (AI) scams: voice clones and deepfakes
 
 https://intelligentiaantiqua.com/articles/ai-scams-voice-clones-and-deepfakes/
