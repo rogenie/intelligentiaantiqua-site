@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">What a viral “discovery” has vs what a real one has</text>
+  <rect x="16" y="52" width="236" height="200" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="30" y="80" fill="#8a341f" font-family="Georgia, serif" font-size="16">The viral clip</text>
+  <text x="30" y="114" fill="#1c1612" font-family="Georgia, serif" font-size="14">• Millions of views</text>
+  <text x="30" y="142" fill="#1c1612" font-family="Georgia, serif" font-size="14">• Perfect, dramatic footage</text>
+  <text x="30" y="170" fill="#1c1612" font-family="Georgia, serif" font-size="14">• “Scientists confirm”</text>
+  <text x="30" y="198" fill="#1c1612" font-family="Georgia, serif" font-size="14">• No named team or paper</text>
+  <rect x="268" y="52" width="236" height="200" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="282" y="80" fill="#1d4a38" font-family="Georgia, serif" font-size="16">The real find</text>
+  <text x="282" y="114" fill="#1c1612" font-family="Georgia, serif" font-size="14">• A named team and site</text>
+  <text x="282" y="142" fill="#1c1612" font-family="Georgia, serif" font-size="14">• A museum or university</text>
+  <text x="282" y="170" fill="#1c1612" font-family="Georgia, serif" font-size="14">• A paper others can check</text>
+  <text x="282" y="198" fill="#1c1612" font-family="Georgia, serif" font-size="14">• News outlets with sources</text>
+  <text x="16" y="282" fill="#4a433c" font-family="Georgia, serif" font-size="15">Views measure attention. Evidence measures truth.</text>
+</svg>

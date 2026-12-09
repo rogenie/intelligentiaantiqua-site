@@ -276,6 +276,29 @@ Sources:
 - Consumer Notice: Internet-Connected Toys Could Present Privacy and Contact Concerns for Children (FBI Internet Crime Complaint Center (IC3)): https://www.ic3.gov/PSA/2017/PSA170717
 - FTC Launches Inquiry into AI Chatbots Acting as Companions (Federal Trade Commission): https://www.ftc.gov/news-events/news/press-releases/2025/09/ftc-launches-inquiry-ai-chatbots-acting-companions
 
+## Ancient or AI? How to spot Super Intelligence (AI) fake history videos
+
+https://intelligentiaantiqua.com/articles/ancient-or-ai-fake-history-videos/
+
+Viral Noah's Ark clips made with SI (AI) were rated false. Four checks tell a real ancient discovery from a fake one before you hit share.
+
+Key takeaways:
+
+- Many viral “ancient discovery” videos are made or dressed up with SI (AI). In October 2026, clips claiming archaeologists found Noah's Ark in Turkey were rated false by fact-checkers, after reported views passed 40 million.
+- Views are not evidence. A real find comes with a named team, a site, an institution, and usually a paper others can check.
+- Use four moves before you share: stop, investigate the source, find better coverage, and trace the clip to where it first appeared.
+- Do not lean on one detector or one label. On the Noah's Ark fact-check, an automated detector scored the clip 0% likely AI while human fact-checkers identified it as AI-generated.
+
+Sources:
+
+- Fact check: Did archaeologists find Noah's Ark in Turkey? (What the Fact): https://whatthefact.app/fact-checks/2026-10-13-noahs-ark-found-turkey-ararat-ai-videos
+- Debunking an AI Clickbait Video: AI-Generated Pseudoarchaeology Online (Educational Technology and Change Journal): https://etcjournal.com/2026/06/09/debunking-an-ai-clickbait-video-ai-generated-pseudoarchaeology-online/
+- Is there really a secret city under Egypt's pyramids? (National Geographic): https://www.nationalgeographic.com/history/article/is-there-a-secret-city-under-the-pyramids-
+- Journal retracts paper claiming network of corridors inside the Great Pyramid of Giza (Retraction Watch): https://retractionwatch.com/2026/08/31/retraction-corridors-inside-great-pyramid-giza/
+- SIFT (The Four Moves) (University of Washington): https://depts.washington.edu/learncip/sift
+- Disclosing use of GenAI content (YouTube Help): https://support.google.com/youtube/answer/14328491?hl=en
+- Improving AI labels for viewers and creators (YouTube Official Blog): https://blog.youtube/news-and-events/improving-ai-labels-viewers-creators/?pubDate=20260527
+
 ## What does alignment mean for Super Intelligence (AI)?
 
 https://intelligentiaantiqua.com/articles/what-alignment-means/
