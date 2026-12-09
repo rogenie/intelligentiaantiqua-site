@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="70" y="90" width="180" height="270" rx="18" fill="#241e18"/>
+  <rect x="82" y="112" width="156" height="210" fill="#e2c39a"/>
+  <path d="M100 270 L160 160 L220 270 Z" fill="#c9a36b" stroke="#6b3a24" stroke-width="2"/>
+  <text x="160" y="300" text-anchor="middle" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="16">“FOUND IT”</text>
+  <text x="300" y="140" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="30">Ancient or AI?</text>
+  <text x="300" y="190" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">☐ Who says so? A museum or a repost?</text>
+  <text x="300" y="230" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">☐ Did a fact-checker cover it?</text>
+  <text x="300" y="270" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="22">☐ Where did the clip first appear?</text>
+  <text x="48" y="400" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">A big discovery comes with a paper trail. A fake comes with views.</text>
+</svg>
