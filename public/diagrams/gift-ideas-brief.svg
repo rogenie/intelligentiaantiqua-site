@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">Brief it like a friend who has never met her</text>
+  <rect x="16" y="52" width="230" height="170" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="30" y="80" fill="#8a341f" font-family="Georgia, serif" font-size="15">Vague</text>
+  <text x="30" y="112" fill="#1c1612" font-family="Georgia, serif" font-size="15">“Gift ideas for my mom”</text>
+  <text x="30" y="150" fill="#4a433c" font-family="Georgia, serif" font-size="14">You get: candles, a mug,</text>
+  <text x="30" y="172" fill="#4a433c" font-family="Georgia, serif" font-size="14">a robe. Anyone’s mom.</text>
+  <rect x="274" y="52" width="230" height="170" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="288" y="80" fill="#1d4a38" font-family="Georgia, serif" font-size="15">Briefed</text>
+  <text x="288" y="108" fill="#1c1612" font-family="Georgia, serif" font-size="14">Who: mom, 64, gardener</text>
+  <text x="288" y="132" fill="#1c1612" font-family="Georgia, serif" font-size="14">Already has: every trowel</text>
+  <text x="288" y="156" fill="#1c1612" font-family="Georgia, serif" font-size="14">Budget: under $40</text>
+  <text x="288" y="180" fill="#1c1612" font-family="Georgia, serif" font-size="14">Needed by: Dec 24</text>
+  <text x="288" y="204" fill="#1c1612" font-family="Georgia, serif" font-size="14">Ask: 10 ideas, no links</text>
+  <text x="16" y="260" fill="#1d4a38" font-family="Georgia, serif" font-size="15">More detail in, fewer generic ideas out.</text>
+</svg>
