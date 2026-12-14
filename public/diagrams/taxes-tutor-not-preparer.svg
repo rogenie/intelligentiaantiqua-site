@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">A good tax tutor, a risky tax preparer</text>
+  <rect x="16" y="52" width="230" height="170" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="30" y="80" fill="#1d4a38" font-family="Georgia, serif" font-size="15">The chatbot can</text>
+  <text x="30" y="112" fill="#1c1612" font-family="Georgia, serif" font-size="14">Explain a tax term</text>
+  <text x="30" y="138" fill="#1c1612" font-family="Georgia, serif" font-size="14">List documents to gather</text>
+  <text x="30" y="164" fill="#1c1612" font-family="Georgia, serif" font-size="14">Draft questions for a pro</text>
+  <rect x="274" y="52" width="230" height="170" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="288" y="80" fill="#8a341f" font-family="Georgia, serif" font-size="15">You check at the source</text>
+  <text x="288" y="112" fill="#1c1612" font-family="Georgia, serif" font-size="14">Amounts and limits</text>
+  <text x="288" y="138" fill="#1c1612" font-family="Georgia, serif" font-size="14">Deadlines</text>
+  <text x="288" y="164" fill="#1c1612" font-family="Georgia, serif" font-size="14">What goes on each line</text>
+  <text x="288" y="190" fill="#4a433c" font-family="Georgia, serif" font-size="13">IRS.gov, software, or a pro</text>
+  <text x="16" y="260" fill="#1d4a38" font-family="Georgia, serif" font-size="15">Let it teach. Let the IRS or a pro do the math.</text>
+</svg>

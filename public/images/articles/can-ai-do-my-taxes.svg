@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="80" y="100" width="180" height="230" fill="#fbf7f0" stroke="#241e18" stroke-width="2"/>
+  <rect x="98" y="120" width="144" height="18" fill="#e2c39a"/>
+  <line x1="98" y1="162" x2="242" y2="162" stroke="#4a433c" stroke-width="2"/>
+  <line x1="98" y1="190" x2="242" y2="190" stroke="#4a433c" stroke-width="2"/>
+  <line x1="98" y1="218" x2="242" y2="218" stroke="#4a433c" stroke-width="2"/>
+  <line x1="98" y1="246" x2="200" y2="246" stroke="#4a433c" stroke-width="2"/>
+  <rect x="98" y="270" width="70" height="36" fill="none" stroke="#8a341f" stroke-width="2"/>
+  <text x="108" y="294" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="18">$ ?</text>
+  <rect x="310" y="110" width="420" height="58" rx="10" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="328" y="146" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="20">Let the chatbot explain the words.</text>
+  <rect x="310" y="190" width="420" height="58" rx="10" fill="#fbf7f0" stroke="#241e18"/>
+  <text x="328" y="226" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="20">Check every number with the IRS or a pro.</text>
+  <rect x="310" y="270" width="420" height="58" rx="10" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="328" y="306" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="20">Keep your SSN out of the chat.</text>
+  <text x="48" y="392" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">A good tax tutor. A risky tax preparer.</text>
+</svg>
