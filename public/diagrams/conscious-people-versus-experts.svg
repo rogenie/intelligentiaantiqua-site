@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280">
+  <rect width="520" height="280" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">Is ChatGPT conscious? Two answers</text>
+  <rect x="16" y="52" width="230" height="170" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="30" y="80" fill="#8a341f" font-family="Georgia, serif" font-size="15">300 US adults, 2024</text>
+  <text x="30" y="118" fill="#1c1612" font-family="Georgia, serif" font-size="30">About 2 in 3</text>
+  <text x="30" y="150" fill="#1c1612" font-family="Georgia, serif" font-size="14">gave it some chance</text>
+  <text x="30" y="172" fill="#1c1612" font-family="Georgia, serif" font-size="14">of being conscious</text>
+  <rect x="274" y="52" width="230" height="170" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="288" y="80" fill="#1d4a38" font-family="Georgia, serif" font-size="15">19 researchers, 2023</text>
+  <text x="288" y="118" fill="#1c1612" font-family="Georgia, serif" font-size="30">None</text>
+  <text x="288" y="150" fill="#1c1612" font-family="Georgia, serif" font-size="14">of today’s systems</text>
+  <text x="288" y="172" fill="#1c1612" font-family="Georgia, serif" font-size="14">is conscious</text>
+  <text x="16" y="260" fill="#1d4a38" font-family="Georgia, serif" font-size="15">A good conversation is not a test for a mind.</text>
+</svg>
