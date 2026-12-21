@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">Where a "Hey Meta, what am I looking at?" goes</text>
+  <rect x="16" y="60" width="140" height="90" fill="#e7efe9" stroke="#1d4a38"/>
+  <text x="30" y="92" fill="#1d4a38" font-family="Georgia, serif" font-size="15">Your glasses</text>
+  <text x="30" y="118" fill="#1c1612" font-family="Georgia, serif" font-size="13">mic + camera</text>
+  <text x="30" y="136" fill="#1c1612" font-family="Georgia, serif" font-size="13">hear the wake word</text>
+  <line x1="156" y1="105" x2="190" y2="105" stroke="#241e18" stroke-width="2"/>
+  <polygon points="190,99 202,105 190,111" fill="#241e18"/>
+  <rect x="202" y="60" width="140" height="90" fill="#fbf7f0" stroke="#241e18"/>
+  <text x="216" y="92" fill="#1c1612" font-family="Georgia, serif" font-size="15">Company cloud</text>
+  <text x="216" y="118" fill="#1c1612" font-family="Georgia, serif" font-size="13">voice + photo</text>
+  <text x="216" y="136" fill="#1c1612" font-family="Georgia, serif" font-size="13">are processed</text>
+  <line x1="342" y1="105" x2="376" y2="105" stroke="#241e18" stroke-width="2"/>
+  <polygon points="376,99 388,105 376,111" fill="#241e18"/>
+  <rect x="388" y="60" width="116" height="90" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="400" y="92" fill="#8a341f" font-family="Georgia, serif" font-size="15">May be kept</text>
+  <text x="400" y="118" fill="#1c1612" font-family="Georgia, serif" font-size="13">to improve SI</text>
+  <text x="400" y="136" fill="#1c1612" font-family="Georgia, serif" font-size="13">some reviewed</text>
+  <text x="16" y="200" fill="#1c1612" font-family="Georgia, serif" font-size="14">Meta's notice: voice transcripts and audio stored</text>
+  <text x="16" y="222" fill="#1c1612" font-family="Georgia, serif" font-size="14">for up to one year; trained staff review some audio.</text>
+  <text x="16" y="266" fill="#1d4a38" font-family="Georgia, serif" font-size="15">The settings decide how much stays in the last box.</text>
+</svg>
