@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="320" viewBox="0 0 520 320">
+  <rect width="520" height="320" fill="#fbf7f0"/>
+  <text x="16" y="32" fill="#1c1612" font-family="Georgia, serif" font-size="17">Famous AI predictions, scored</text>
+  <line x1="16" y1="49" x2="504" y2="49" stroke="#d8cbb8"/>
+  <text x="16" y="72" fill="#4a433c" font-family="Georgia, serif" font-size="14">Simon, 1960</text>
+  <text x="126" y="72" fill="#1c1612" font-family="Georgia, serif" font-size="14">Any job in 20 years</text>
+  <text x="504" y="72" text-anchor="end" fill="#8a341f" font-family="Georgia, serif" font-size="15" font-weight="bold">Missed</text>
+  <line x1="16" y1="85" x2="504" y2="85" stroke="#d8cbb8"/>
+  <text x="16" y="108" fill="#4a433c" font-family="Georgia, serif" font-size="14">Turing, 1950</text>
+  <text x="126" y="108" fill="#1c1612" font-family="Georgia, serif" font-size="14">Fools you in a chat by 2000</text>
+  <text x="504" y="108" text-anchor="end" fill="#1d4a38" font-family="Georgia, serif" font-size="15" font-weight="bold">Late, but right</text>
+  <line x1="16" y1="121" x2="504" y2="121" stroke="#d8cbb8"/>
+  <text x="16" y="144" fill="#4a433c" font-family="Georgia, serif" font-size="14">Hinton, 2016</text>
+  <text x="126" y="144" fill="#1c1612" font-family="Georgia, serif" font-size="14">Stop training radiologists</text>
+  <text x="504" y="144" text-anchor="end" fill="#8a341f" font-family="Georgia, serif" font-size="15" font-weight="bold">Missed</text>
+  <line x1="16" y1="157" x2="504" y2="157" stroke="#d8cbb8"/>
+  <text x="16" y="180" fill="#4a433c" font-family="Georgia, serif" font-size="14">Musk, 2019</text>
+  <text x="126" y="180" fill="#1c1612" font-family="Georgia, serif" font-size="14">A million robotaxis next year</text>
+  <text x="504" y="180" text-anchor="end" fill="#8a341f" font-family="Georgia, serif" font-size="15" font-weight="bold">Missed</text>
+  <line x1="16" y1="193" x2="504" y2="193" stroke="#d8cbb8"/>
+  <text x="16" y="216" fill="#4a433c" font-family="Georgia, serif" font-size="14">Musk, 2024</text>
+  <text x="126" y="216" fill="#1c1612" font-family="Georgia, serif" font-size="14">Smarter than any human in 2025</text>
+  <text x="504" y="216" text-anchor="end" fill="#8a5a1f" font-family="Georgia, serif" font-size="15" font-weight="bold">Date moved</text>
+  <line x1="16" y1="229" x2="504" y2="229" stroke="#d8cbb8"/>
+  <text x="16" y="252" fill="#4a433c" font-family="Georgia, serif" font-size="14">Altman, 2025</text>
+  <text x="126" y="252" fill="#1c1612" font-family="Georgia, serif" font-size="14">New insights in 2026</text>
+  <text x="504" y="252" text-anchor="end" fill="#1d4a38" font-family="Georgia, serif" font-size="15" font-weight="bold">Called it</text>
+  <line x1="16" y1="265" x2="504" y2="265" stroke="#d8cbb8"/>
+  <text x="16" y="288" fill="#4a433c" font-family="Georgia, serif" font-size="14">Gates, 2026</text>
+  <text x="126" y="288" fill="#1c1612" font-family="Georgia, serif" font-size="14">Office jobs hit in 2 years</text>
+  <text x="504" y="288" text-anchor="end" fill="#2a4274" font-family="Georgia, serif" font-size="15" font-weight="bold">Ticking</text>
+</svg>

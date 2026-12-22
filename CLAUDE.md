@@ -14,3 +14,12 @@ On a publish morning:
 4. If no guide is dated today, write today's guide as usual and publish it now.
 
 Never put two guides on the same date. A live guide must not link to a queued one.
+
+## Content focus: famous predictions, cited (Dec 22, 2026, asked for by Creator Rogenie)
+
+Famous people's SI (AI) predictions now lead the content plan. When choosing a queue topic:
+
+- About one new guide in three covers a prediction: one person or one claim ("Will work really be optional?"), with the original quote, the date it was said, and what has happened since. The other two keep covering scams, privacy, and how-to topics.
+- Trace every quote to the interview, post, paper, or a major outlet quoting it word for word. Viral prediction lists are leads, never sources. Judge the claim, not the person. No price or investment predictions.
+- `famous-ai-predictions` is the scoreboard. When a deadline passes or someone moves a date, update that guide and its diagram, and bump `updatedDate`.
+- Keep them short: aim for under 900 words.

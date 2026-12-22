@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <text x="64" y="96" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="34">Famous AI predictions, checked</text>
+  <text x="64" y="158" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="34" font-weight="bold">3</text>
+  <text x="110" y="158" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">missed</text>
+  <text x="64" y="206" fill="#8a5a1f" font-family="Palatino, Georgia, serif" font-size="34" font-weight="bold">1</text>
+  <text x="110" y="206" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">date moved</text>
+  <text x="64" y="254" fill="#1d4a38" font-family="Palatino, Georgia, serif" font-size="34" font-weight="bold">1</text>
+  <text x="110" y="254" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">late, but right</text>
+  <text x="64" y="302" fill="#1d4a38" font-family="Palatino, Georgia, serif" font-size="34" font-weight="bold">1</text>
+  <text x="110" y="302" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">called it</text>
+  <text x="64" y="350" fill="#2a4274" font-family="Palatino, Georgia, serif" font-size="34" font-weight="bold">1</text>
+  <text x="110" y="350" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">still ticking</text>
+  <text x="64" y="404" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="22">Real quotes. Real dates. No crystal ball.</text>
+</svg>
