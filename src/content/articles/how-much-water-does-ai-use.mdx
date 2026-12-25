@@ -1,0 +1,162 @@
+---
+title: "How much water does AI use? Super Intelligence (AI) by the numbers"
+description: "A typical ChatGPT query uses about 0.33 watt-hours and less than a drop of water on site, OpenAI says. Heavy jobs and whole data centers are a different story."
+slug: how-much-water-does-ai-use
+pillar: ai-basics
+tags:
+  - beginners
+  - basics
+  - energy
+  - water
+publishDate: 2027-01-01
+updatedDate: 2027-01-01
+author: Intelligentia Antiqua Research Desk
+readingLevel: beginner
+featuredImage: "/images/articles/how-much-water-does-ai-use.svg"
+featuredImageAlt: "One small water drop beside a large data center building, labelled: one question is small, the building is not, and both numbers can be true."
+featuredImageWidth: 800
+featuredImageHeight: 450
+keyTakeaways:
+  - "OpenAI says the median ChatGPT or Codex query in July 2026 used 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center, plus about 0.91 milliliters at power plants for its U.S. sites."
+  - "The average query used 2.9 watt-hours, almost nine times the median, because a small share of long, demanding jobs uses far more."
+  - "The bottle-of-water claim comes from a university study of GPT-3, an older model. It said one bottle covered roughly 10 to 50 responses, not one."
+  - "The total is still large. U.S. data centers used about 4.7% of the country's electricity in 2024, and that covers far more than chatbots."
+sources:
+  - title: "How much water and electricity does AI use?"
+    url: "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+    publisher: "OpenAI"
+    accessed: "2026-12-25"
+  - title: "Inference Water and Energy Use"
+    url: "https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf"
+    publisher: "OpenAI"
+    accessed: "2026-12-25"
+  - title: "Measuring the environmental impact of AI inference"
+    url: "https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference"
+    publisher: "Google Cloud"
+    accessed: "2026-12-25"
+  - title: "Making AI Less “Thirsty”: Uncovering and Addressing the Secret Water Footprint of AI Models"
+    url: "https://arxiv.org/html/2304.03271v5"
+    publisher: "arXiv"
+    accessed: "2026-12-25"
+  - title: "Key Questions on Energy and AI: Executive summary"
+    url: "https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
+    publisher: "International Energy Agency"
+    accessed: "2026-12-25"
+  - title: "United States Data Center Energy Usage Report: 2025 Update"
+    url: "https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update"
+    publisher: "U.S. Department of Energy and Lawrence Berkeley National Laboratory"
+    accessed: "2026-12-25"
+  - title: "Water Behind the Watts: The Hidden Risk of Powering Data Centers"
+    url: "https://www.ceres.org/resources/reports/water-behind-the-watts-the-hidden-risk-of-powering-data-centers"
+    publisher: "Ceres"
+    accessed: "2026-12-25"
+faq:
+  - question: "How much water does ChatGPT use per question?"
+    answer: "OpenAI says the median query in July 2026 used 0.002 milliliters of water at the data center. Making the electricity used about 0.91 milliliters more at the median, counting U.S. sites only. Averages were higher: 0.97 milliliters at the data center and 11 milliliters at U.S. power plants."
+  - question: "Does one ChatGPT message use a bottle of water?"
+    answer: "Not according to the study behind the claim. It estimated that GPT-3, an older model, used a 500 milliliter bottle for roughly 10 to 50 medium-length responses, depending on when and where it ran."
+  - question: "How much electricity does one AI prompt use?"
+    answer: "OpenAI reports a median of 0.33 watt-hours per ChatGPT or Codex query for July 2026, about 15 seconds of TV. Google reported 0.24 watt-hours for the median Gemini Apps text prompt in May 2025. The two studies used different methods, so they do not make a fair race."
+  - question: "Why do AI data centers need water?"
+    answer: "Some data centers use water to cool their machines, and many of the power plants that supply their electricity use water too. That is why studies count water at the building and water at the power plant separately."
+---
+
+import Figure from '../../components/Figure.astro';
+
+You asked a chatbot for a soup recipe. Then somebody online told you it cost the planet a bottle of water. Now you feel guilty about soup.
+
+A typical question uses far less than that. <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI says</a> its median query in July 2026 used 0.33 watt-hours of electricity and 0.002 milliliters of water at the data center. Making the electricity took roughly another milliliter, counting U.S. sites only.
+
+That is one question. The industry behind it is enormous, and its total is a fair thing to worry about. This page keeps the two numbers apart, because most of the shouting about <a href="/glossary/#super-intelligence">Super Intelligence (SI), still widely called AI</a>, comes from mixing them up.
+
+## How much water does one AI question use?
+
+One typical AI question uses somewhere between a speck and about five drops of water at the data center, according to OpenAI and Google.
+
+| What was measured | Electricity | Water at the data center |
+| --- | --- | --- |
+| ChatGPT and Codex, median query, July 2026 (<a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">OpenAI</a>) | 0.33 Wh | 0.002 mL |
+| ChatGPT and Codex, average query, July 2026 (<a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI</a>) | 2.9 Wh | 0.97 mL |
+| Gemini Apps, median text prompt, May 2025 (<a href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference">Google</a>) | 0.24 Wh | 0.26 mL |
+
+OpenAI compares its median to 15 seconds of TV. Google compares its own to less than nine seconds. Please do not crown a winner. The studies covered different months, buildings, and kinds of request.
+
+Power plants use water too. <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI’s report</a> puts that at a median of 0.91 milliliters per query and an average of 11, for its U.S. sites. When you see a tiny water number, ask whether the power plant is in it.
+
+## Why is the average so much bigger than the typical question?
+
+The average is bigger because a small share of long, demanding jobs uses far more power than everyone else’s quick questions.
+
+“Median” means the one in the middle: half of queries used less, half used more. The average adds everything up and shares it out, so the giants pull it upward. In <a href="https://cdn.openai.com/pdf/inference-energy-and-water-use.pdf">OpenAI’s data</a>, the average query used almost nine times the electricity of the median one.
+
+<Figure
+  src="/diagrams/ai-energy-median-average.svg"
+  width={520}
+  height={280}
+  alt="Two bars showing electricity per ChatGPT or Codex query in July 2026: the median is 0.33 watt-hours and the average is 2.9 watt-hours, almost nine times longer."
+  caption="Same company, same month. The typical question is small. The heavy jobs drag the average up."
+/>
+
+So the kind of job matters. The <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">International Energy Agency</a> says video generation, reasoning, and agent tasks can use hundreds or thousands of times more energy per query than simple text. If agents are new to you, here is <a href="/articles/what-is-an-ai-agent/">what an AI agent is</a>.
+
+## Does ChatGPT really use a bottle of water per message?
+
+No, the well-known study behind the bottle claim never said one message uses one bottle.
+
+The <a href="https://arxiv.org/html/2304.03271v5">paper</a> looked at GPT-3, an older model. It estimated “a 500ml bottle of water for roughly 10 – 50 medium-length responses, depending on when and where it is deployed.” Somewhere between the paper and your feed, the “10 to 50” fell off.
+
+The researchers were not being silly. They counted power plant water as well as cooling water, and most of their U.S. estimate came from the power plants. That was a useful point then, and it still is. It is just not a measurement of the chatbot you opened this morning.
+
+## Is AI bad for the environment, then?
+
+AI’s total footprint is large and growing quickly, even though a typical question is small.
+
+A <a href="https://www.energy.gov/documents/united-states-data-center-energy-usage-report-2025-update">Lawrence Berkeley National Laboratory report</a> published in June 2026 estimates that U.S. data centers used 192 terawatt-hours in 2024, or 4.7% of the country’s electricity. Its main forecast for 2030 is 11.8%. Data centers also run much more than AI, so do not pin all of that on chatbots.
+
+Worldwide, the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA</a> expects data center electricity use to roughly double, from 485 terawatt-hours in 2025 to 950 in 2030. It expects the AI-focused part to triple.
+
+<Figure
+  src="/diagrams/ai-water-two-questions.svg"
+  width={520}
+  height={280}
+  alt="Two boxes. One question: about 0.33 watt-hours at the median. All U.S. data centers in 2024: 192 terawatt-hours, 4.7 percent of the country's electricity."
+  caption="Two true numbers that answer two different questions."
+/>
+
+Place matters as well. A liter in a rainy region is not the same as a liter in a dry one. <a href="https://www.ceres.org/resources/reports/water-behind-the-watts-the-hidden-risk-of-powering-data-centers">Ceres</a>, a sustainability nonprofit, looked at seven states with many data centers in August 2026. It found that 66% of the power plants there that use water faced medium-high to extremely high water stress. A per-question average cannot tell a town whether its own wells are fine.
+
+## Can you trust the companies’ numbers?
+
+Trust them as useful estimates with gaps, because each company measured itself.
+
+Both list their limits, which is to their credit:
+
+- **OpenAI** covered one month and just over a quarter of the capacity it uses to answer queries. <a href="https://openai.com/index/how-much-water-and-electricity-does-ai-use">Its headline numbers</a> leave out training, building data centers, and making chips. For one recent flagship model, it says the main training stage works out to about 2.43 watt-hours per query so far. That is more than the median query itself.
+- **Google** says its <a href="https://cloud.google.com/blog/products/infrastructure/measuring-the-environmental-impact-of-ai-inference">data and claims</a> “have not been verified by an independent third-party.”
+
+None of this makes the numbers useless. They are a starting point, not a final verdict.
+
+## What can you actually do about it?
+
+Skip the guilt over small text questions, and save your attention for the heavy jobs and the local decisions.
+
+1. **Match the tool to the job.** Quick question, quick text answer. Save video and long agent tasks for when you want the result, since the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA</a> says those can use far more energy.
+2. **Ask well once.** Fewer do-overs means fewer queries. Here is <a href="/articles/how-to-ask-a-clear-question/">how to ask a clear question</a>.
+3. **Ask the local questions.** If a data center is planned near you, ask how it will be cooled, where the water comes from, and which power plants will supply it.
+4. **Check the number before you share it.** Is it per question, or for a whole industry? Typical, or average? Does it include the power plant? Which model, and what year?
+
+Do this, not that. Do ask who measured it. Do not ask the chatbot and stop there, because <a href="/articles/why-ai-makes-things-up/">chatbots make things up</a>, including about themselves.
+
+Enjoy the soup.
+
+## What should you read next?
+
+Read the plain-English definition next, so you know what is running in that building when you press send.
+
+<p class="next-step"><a href="/articles/what-is-ai/">Next: what is Super Intelligence (AI)?</a></p>
+
+The topic hub is <a href="/pillars/ai-basics/">Super Intelligence (AI)</a>. For the wider energy picture, the <a href="https://www.iea.org/reports/key-questions-on-energy-and-ai/executive-summary">IEA’s summary</a> is a clear next stop.
+
+## A note on advice
+
+This page is general education, not professional advice. The figures are estimates from the dates shown, and they will change as models and data centers change. Read the <a href="/disclaimer/">full disclaimer</a>.

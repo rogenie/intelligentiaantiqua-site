@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280">
+  <rect width="520" height="280" fill="#fbf7f0"/>
+  <text x="16" y="36" fill="#1c1612" font-family="Georgia, serif" font-size="16">Electricity per ChatGPT or Codex query, July 2026</text>
+  <text x="16" y="80" fill="#1d4a38" font-family="Georgia, serif" font-size="16">Median (the one in the middle)</text>
+  <rect x="16" y="92" width="46" height="34" fill="#1d4a38"/>
+  <text x="74" y="115" fill="#1c1612" font-family="Georgia, serif" font-size="16">0.33 Wh</text>
+  <text x="16" y="162" fill="#8a341f" font-family="Georgia, serif" font-size="16">Average (pulled up by heavy jobs)</text>
+  <rect x="16" y="174" width="404" height="34" fill="#8a341f"/>
+  <text x="432" y="197" fill="#1c1612" font-family="Georgia, serif" font-size="16">2.9 Wh</text>
+  <text x="16" y="250" fill="#4a433c" font-family="Georgia, serif" font-size="15">Source: OpenAI, December 2026. Bars drawn to scale.</text>
+</svg>
