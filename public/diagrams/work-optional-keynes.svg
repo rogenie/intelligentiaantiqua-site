@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="240" viewBox="0 0 520 240">
+  <rect x="0" y="0" width="520" height="240" fill="#fbf7f0"/>
+  <text x="16" y="34" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="17">Hours in a working week</text>
+  <text x="16" y="72" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="14">Keynes’s prediction for about 2030</text>
+  <rect x="16" y="82" width="187.5" height="34" fill="#8a5a1f"/>
+  <text x="213.5" y="105" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="16">15 hours</text>
+  <text x="16" y="150" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="14">U.S. private-sector average, November 2026</text>
+  <rect x="16" y="160" width="430.0" height="34" fill="#1d4a38"/>
+  <text x="434.0" y="183" text-anchor="end" fill="#fbf7f0" font-family="Georgia, serif" font-size="16">34.4 hours</text>
+  <text x="16" y="224" text-anchor="start" fill="#4a433c" font-family="Georgia, serif" font-size="13">Sources: Friedman, NBER; U.S. Bureau of Labor Statistics</text>
+</svg>
