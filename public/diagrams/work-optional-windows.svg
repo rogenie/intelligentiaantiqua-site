@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="280" viewBox="0 0 520 280">
+  <rect x="0" y="0" width="520" height="280" fill="#fbf7f0"/>
+  <text x="16" y="34" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="17">Two promises, two windows</text>
+  <text x="30" y="72" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="14">Universal epic income (said December 2026)</text>
+  <rect x="186.37500000000102" y="82" width="112.5" height="28" fill="#1d4a38"/>
+  <text x="242.62500000000102" y="101" text-anchor="middle" fill="#fbf7f0" font-family="Georgia, serif" font-size="14">5 to 10 years</text>
+  <text x="30" y="142" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="14">Work optional (said November 2025)</text>
+  <rect x="274.25000000000205" y="152" width="205.74999999999795" height="28" fill="#2a4274"/>
+  <text x="377.625000000001" y="171" text-anchor="middle" fill="#fbf7f0" font-family="Georgia, serif" font-size="14">10 to 20 years</text>
+  <rect x="30" y="204" width="450" height="2" fill="#241e18"/>
+  <rect x="29.0" y="199" width="2" height="12" fill="#241e18"/>
+  <text x="30.0" y="230" text-anchor="middle" fill="#4a433c" font-family="Georgia, serif" font-size="14">2025</text>
+  <rect x="141.5" y="199" width="2" height="12" fill="#241e18"/>
+  <text x="142.5" y="230" text-anchor="middle" fill="#4a433c" font-family="Georgia, serif" font-size="14">2030</text>
+  <rect x="254.0" y="199" width="2" height="12" fill="#241e18"/>
+  <text x="255.0" y="230" text-anchor="middle" fill="#4a433c" font-family="Georgia, serif" font-size="14">2035</text>
+  <rect x="366.5" y="199" width="2" height="12" fill="#241e18"/>
+  <text x="367.5" y="230" text-anchor="middle" fill="#4a433c" font-family="Georgia, serif" font-size="14">2040</text>
+  <rect x="479.0" y="199" width="2" height="12" fill="#241e18"/>
+  <text x="480.0" y="230" text-anchor="middle" fill="#4a433c" font-family="Georgia, serif" font-size="14">2045</text>
+  <text x="16" y="264" text-anchor="start" fill="#4a433c" font-family="Georgia, serif" font-size="14">Neither window has closed. Verdict: still ticking.</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect x="0" y="0" width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <text x="64" y="104" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="40">Will work be optional?</text>
+  <text x="64" y="176" text-anchor="start" fill="#8a341f" font-family="Georgia, serif" font-size="22">The claim</text>
+  <text x="64" y="212" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="30">“maybe it’s 10, 20 years”</text>
+  <text x="64" y="280" text-anchor="start" fill="#1d4a38" font-family="Georgia, serif" font-size="22">The verdict</text>
+  <text x="64" y="316" text-anchor="start" fill="#1c1612" font-family="Georgia, serif" font-size="30">Still ticking</text>
+  <text x="64" y="388" text-anchor="start" fill="#4a433c" font-family="Georgia, serif" font-size="24">Keep your alarm clock.</text>
+</svg>
