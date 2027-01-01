@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#f4efe6"/>
+  <rect x="24" y="24" width="752" height="402" fill="none" stroke="#241e18" stroke-width="2"/>
+  <rect x="100" y="62" width="190" height="310" rx="22" fill="#f8ebe4" stroke="#6b3a24" stroke-width="2"/>
+  <rect x="150" y="96" width="124" height="44" rx="12" fill="#e2c39a" stroke="#6b3a24"/>
+  <rect x="116" y="160" width="146" height="120" rx="12" fill="#fbf7f0" stroke="#6b3a24"/>
+  <circle cx="276" cy="276" r="34" fill="#8a341f" stroke="#f4efe6" stroke-width="3"/>
+  <text x="164" y="124" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="16">Support line?</text>
+  <text x="130" y="192" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="16">Official number:</text>
+  <text x="130" y="224" fill="#8a341f" font-family="Palatino, Georgia, serif" font-size="20">1-800-•••-••••</text>
+  <text x="130" y="256" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="15">Tap to call</text>
+  <text x="266" y="290" fill="#f4efe6" font-family="Palatino, Georgia, serif" font-size="40">?</text>
+  <text x="350" y="150" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">A fluent answer</text>
+  <text x="350" y="190" fill="#1c1612" font-family="Palatino, Georgia, serif" font-size="28">is not a phone book.</text>
+  <text x="350" y="250" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="21">Get the number from the company.</text>
+  <text x="48" y="408" fill="#4a433c" font-family="Palatino, Georgia, serif" font-size="20">App, typed web address, card, or bill. Then call.</text>
+</svg>

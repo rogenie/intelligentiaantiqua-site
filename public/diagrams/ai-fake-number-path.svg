@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" fill="#fbf7f0"/>
+  <text x="16" y="34" fill="#1c1612" font-family="Georgia, serif" font-size="17">How a fake number reaches you</text>
+  <rect x="16" y="56" width="152" height="160" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="28" y="86" fill="#8a341f" font-family="Georgia, serif" font-size="16">1. Planted</text>
+  <text x="28" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="14">A scammer posts a</text>
+  <text x="28" y="138" fill="#1c1612" font-family="Georgia, serif" font-size="14">fake helpline on a</text>
+  <text x="28" y="160" fill="#1c1612" font-family="Georgia, serif" font-size="14">hijacked page, a PDF</text>
+  <text x="28" y="182" fill="#1c1612" font-family="Georgia, serif" font-size="14">or a forum.</text>
+  <path d="M170 136 h10 m-5 -5 l5 5 l-5 5" fill="none" stroke="#241e18" stroke-width="1.5"/>
+  <rect x="184" y="56" width="152" height="160" fill="#f4efe6" stroke="#6b3a24"/>
+  <text x="196" y="86" fill="#6b3a24" font-family="Georgia, serif" font-size="16">2. Read</text>
+  <text x="196" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="14">An SI (AI) tool</text>
+  <text x="196" y="138" fill="#1c1612" font-family="Georgia, serif" font-size="14">reads the page</text>
+  <text x="196" y="160" fill="#1c1612" font-family="Georgia, serif" font-size="14">while looking for</text>
+  <text x="196" y="182" fill="#1c1612" font-family="Georgia, serif" font-size="14">an answer.</text>
+  <path d="M338 136 h10 m-5 -5 l5 5 l-5 5" fill="none" stroke="#241e18" stroke-width="1.5"/>
+  <rect x="352" y="56" width="152" height="160" fill="#f8ebe4" stroke="#8a341f"/>
+  <text x="364" y="86" fill="#8a341f" font-family="Georgia, serif" font-size="16">3. Repeated</text>
+  <text x="364" y="116" fill="#1c1612" font-family="Georgia, serif" font-size="14">The tool gives you</text>
+  <text x="364" y="138" fill="#1c1612" font-family="Georgia, serif" font-size="14">the number in a</text>
+  <text x="364" y="160" fill="#1c1612" font-family="Georgia, serif" font-size="14">confident</text>
+  <text x="364" y="182" fill="#1c1612" font-family="Georgia, serif" font-size="14">sentence.</text>
+  <text x="16" y="262" fill="#8a341f" font-family="Georgia, serif" font-size="15">Confident is a tone. It is not a check.</text>
+</svg>
